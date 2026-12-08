@@ -1,0 +1,9 @@
+{
+ "username": "shyamgoparaju",
+ "dataset": "shyamgoparaju/triad-sc-v12",
+ "max_active": 5,
+ "max_errors": 2,
+ "queue": ["w1_willems_fm", "w1_willems_m5", "w1_grid_fm", "w1_grid_m5", "w1_serial_m5", "w1_serial_fm",
+           "w2_ablA", "w2_lam0", "w2_ablB", "w2_ablC", "w2_lam1", "w2_lam10", "w2_lam100", "w2_pid",
+           "w3_lomo_outage", "w3_lomo_spike", "w3_bh4", "w3_bh9"]
+}
