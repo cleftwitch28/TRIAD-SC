@@ -176,10 +176,22 @@ def main():
         elif stt == "missing":
             log(f"{key}: {cur} not found on Kaggle - left alone"); s["state"] = "needs Shyam"
     free = CFG["max_active"] - active
-    for key in to_continue:                          # continuations first
+    pri = tuple(CFG.get("priority", []))             # key prefixes that get free slots first (e.g. "dev_")
+    news = [k for k in queue if st[k]["current"] is None and st[k]["state"] == "waiting"]
+    order = ([("c", k) for k in to_continue if k.startswith(pri)] if pri else []) + \
+            ([("n", k) for k in news if k.startswith(pri)] if pri else []) + \
+            [("c", k) for k in to_continue if not (pri and k.startswith(pri))] + \
+            [("n", k) for k in news if not (pri and k.startswith(pri))]
+    for kind, key in order:                          # priority keys first, then continuations, then new notebooks
         if free <= 0:
             break
         s = st[key]
+        if kind == "n":
+            if push(key, s["a"], s["title_a"], [], f"v12_{key}.ipynb"):
+                if not DRY:
+                    s.update(current=s["a"], sessions=1, state="running")
+                free -= 1
+            continue
         retry = s.pop("retry", False)
         if retry:                    # error: same kernel again, inputs = last good session
             nxt, src = s["current"], ([s["last_ok"]] if s.get("last_ok") else [])
@@ -192,15 +204,6 @@ def main():
             free -= 1
         elif retry:
             s["retry"] = True
-    for key in queue:                                # then new notebooks, in queue order
-        if free <= 0:
-            break
-        s = st[key]
-        if s["current"] is None and s["state"] == "waiting":
-            if push(key, s["a"], s["title_a"], [], f"v12_{key}.ipynb"):
-                if not DRY:
-                    s.update(current=s["a"], sessions=1, state="running")
-                free -= 1
     if all(st[k]["state"] == "done" for k in queue) and not st.get("_summary"):
         refs = [st[k]["current"] for k in queue]
         if push("summary", f"{USER}/triad-sc-v12-summary", "triad-sc-v12-summary", refs, "v12_summary.ipynb") and not DRY:

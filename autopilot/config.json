@@ -32,5 +32,10 @@
   "dev_": "shyamgoparaju/triad-sc-v12-fix",
   "fx_": "shyamgoparaju/triad-sc-v12-fix"
  },
- "queue_note": "9 Dec: dev_* = go/no-go runs of the v12 fix on development seeds 40000-40199 (code: triad-sc-v12-fix)."
+ "queue_note": "9 Dec: dev_* = go/no-go runs of the v12 fix on development seeds 40000-40199 (code: triad-sc-v12-fix).",
+ "priority": [
+  "dev_",
+  "fx_"
+ ],
+ "priority_note": "9 Dec (Shyam): dev runs of the v12 fix get free slots before wave-1 continuations."
 }
