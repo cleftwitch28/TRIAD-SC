@@ -26,9 +26,9 @@
   "current": "shyamgoparaju/v12-w1-grid-fm-b",
   "sessions": 2,
   "errors": 0,
-  "state": "running",
-  "last_ok": "shyamgoparaju/v12-w1-grid-fm",
-  "checked": "shyamgoparaju/v12-w1-grid-fm"
+  "state": "done",
+  "last_ok": "shyamgoparaju/v12-w1-grid-fm-b",
+  "checked": "shyamgoparaju/v12-w1-grid-fm-b"
  },
  "w1_grid_m5": {
   "a": "shyamgoparaju/v12-w1-grid-m5",
@@ -183,9 +183,9 @@
   "a": "shyamgoparaju/triad-sc-v12-dev-grid-m5",
   "title_a": "triad-sc-v12-dev-grid-m5",
   "b": "shyamgoparaju/triad-sc-v12-dev-grid-m5-b",
-  "current": null,
-  "sessions": 0,
+  "current": "shyamgoparaju/triad-sc-v12-dev-grid-m5",
+  "sessions": 1,
   "errors": 0,
-  "state": "waiting"
+  "state": "running"
  }
 }
