@@ -37,6 +37,15 @@ jobs:
           find out -type f -size +20M -delete
           find out -type f | head -200
           du -sh out
+      - name: Print the small diagnostic files (lambda logs, checkpoint choice, verdicts) into this log
+        run: |
+          for f in $(find out -name "lambda_log.csv" -o -name "select_v12*.json" -o -name "verdict_v12*.txt" | sort); do
+            echo "===== $f ($(wc -l < "$f") lines)"
+            case "$f" in
+              *lambda_log.csv) awk 'NR==1 || NR%20==0' "$f" ;;
+              *) cat "$f" ;;
+            esac
+          done
       - uses: actions/upload-artifact@v4
         with:
           name: kaggle-output
