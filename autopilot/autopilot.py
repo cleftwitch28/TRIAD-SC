@@ -103,6 +103,14 @@ def is_done(ref):
         shutil.rmtree(d, ignore_errors=True)
 
 
+def dataset_for(key):
+    """The code dataset a notebook attaches: config "datasets" maps a key prefix (e.g. "dev_") to its own dataset."""
+    for pre, ds in CFG.get("datasets", {}).items():
+        if key.startswith(pre):
+            return ds
+    return CFG["dataset"]
+
+
 def push(key, ref, title, sources, template):
     """Push one session (a new version of kernel `ref`) that runs notebook `template` with `sources` attached."""
     d = tempfile.mkdtemp(prefix="kpush_")
@@ -110,7 +118,7 @@ def push(key, ref, title, sources, template):
         shutil.copy(os.path.join(NB_DIR, template), os.path.join(d, "notebook.ipynb"))
         meta = {"id": ref, "title": title, "code_file": "notebook.ipynb", "language": "python",
                 "kernel_type": "notebook", "is_private": True, "enable_gpu": False, "enable_tpu": False,
-                "enable_internet": False, "dataset_sources": [CFG["dataset"]], "kernel_sources": sources,
+                "enable_internet": False, "dataset_sources": [dataset_for(key)], "kernel_sources": sources,
                 "competition_sources": [], "model_sources": []}
         json.dump(meta, open(os.path.join(d, "kernel-metadata.json"), "w"), indent=1)
         if DRY:
