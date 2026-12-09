@@ -3,21 +3,23 @@
   "a": "shyamgoparaju/v12-w1-willems-fm",
   "title_a": "v12_w1_willems_fm",
   "b": "shyamgoparaju/v12-w1-willems-fm-b",
-  "current": "shyamgoparaju/v12-w1-willems-fm",
-  "sessions": 2,
+  "current": "shyamgoparaju/v12-w1-willems-fm-b",
+  "sessions": 3,
   "errors": 1,
-  "state": "running"
+  "state": "running",
+  "last_ok": "shyamgoparaju/v12-w1-willems-fm",
+  "checked": "shyamgoparaju/v12-w1-willems-fm"
  },
  "w1_willems_m5": {
   "a": "shyamgoparaju/v12-w1-willems-m5",
   "title_a": "v12_w1_willems_m5",
   "b": "shyamgoparaju/v12-w1-willems-m5-b",
-  "current": "shyamgoparaju/v12-w1-willems-m5-b",
-  "sessions": 2,
+  "current": "shyamgoparaju/v12-w1-willems-m5",
+  "sessions": 3,
   "errors": 0,
   "state": "running",
-  "last_ok": "shyamgoparaju/v12-w1-willems-m5",
-  "checked": "shyamgoparaju/v12-w1-willems-m5"
+  "last_ok": "shyamgoparaju/v12-w1-willems-m5-b",
+  "checked": "shyamgoparaju/v12-w1-willems-m5-b"
  },
  "w1_grid_fm": {
   "a": "shyamgoparaju/v12-w1-grid-fm",
