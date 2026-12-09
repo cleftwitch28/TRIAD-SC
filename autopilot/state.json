@@ -48,9 +48,9 @@
   "current": "shyamgoparaju/v12-w1-serial-m5-b",
   "sessions": 2,
   "errors": 0,
-  "state": "running",
-  "last_ok": "shyamgoparaju/v12-w1-serial-m5",
-  "checked": "shyamgoparaju/v12-w1-serial-m5"
+  "state": "done",
+  "last_ok": "shyamgoparaju/v12-w1-serial-m5-b",
+  "checked": "shyamgoparaju/v12-w1-serial-m5-b"
  },
  "w1_serial_fm": {
   "a": "shyamgoparaju/v12-w1-serial-fm",
@@ -165,6 +165,24 @@
   "a": "shyamgoparaju/triad-sc-v12-w3-bh9",
   "title_a": "triad-sc-v12-w3-bh9",
   "b": "shyamgoparaju/triad-sc-v12-w3-bh9-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "dev_serial_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-dev-serial-m5",
+  "title_a": "triad-sc-v12-dev-serial-m5",
+  "b": "shyamgoparaju/triad-sc-v12-dev-serial-m5-b",
+  "current": "shyamgoparaju/triad-sc-v12-dev-serial-m5",
+  "sessions": 1,
+  "errors": 0,
+  "state": "running"
+ },
+ "dev_grid_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-dev-grid-m5",
+  "title_a": "triad-sc-v12-dev-grid-m5",
+  "b": "shyamgoparaju/triad-sc-v12-dev-grid-m5-b",
   "current": null,
   "sessions": 0,
   "errors": 0,
