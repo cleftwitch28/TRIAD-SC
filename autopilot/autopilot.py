@@ -85,16 +85,20 @@ def other(st, key):
 
 
 def is_done(ref):
-    """Download the finished session's output and look for 'evaluation complete' in v12/logs/driver.log."""
+    """Download the finished session's small text outputs and look for 'evaluation complete' in v12/logs/driver.log,
+    or, if that file did not come down, in the notebook's own saved output (the driver prints the same line)."""
     d = tempfile.mkdtemp(prefix="kout_")
+    pat = r"(driver\.log|__notebook__\.ipynb|__results__\.html|\.log)$"
     try:
-        rc, out = kag("kernels", "output", ref, "-p", d, "--file-pattern", r"driver\.log$", timeout=1800)
-        if rc != 0 or not glob.glob(os.path.join(d, "**", "driver.log"), recursive=True):
-            rc, out = kag("kernels", "output", ref, "-p", d, timeout=3600)        # older CLI: everything
-        logs = glob.glob(os.path.join(d, "**", "driver.log"), recursive=True)
-        if not logs:
+        for _ in range(2):                                                      # one retry: downloads sometimes fail
+            rc, out = kag("kernels", "output", ref, "-p", d, "--file-pattern", pat, timeout=1800)
+            files = [f for f in glob.glob(os.path.join(d, "**", "*"), recursive=True) if os.path.isfile(f)]
+            if files:
+                break
+        if not files:
+            log(f"  could not download the outputs of {ref}: {out.strip()[-300:]}")
             return None                                                         # cannot tell
-        return any("evaluation complete" in open(f, errors="ignore").read() for f in logs)
+        return any("evaluation complete" in open(f, errors="ignore").read() for f in files)
     finally:
         shutil.rmtree(d, ignore_errors=True)
 
