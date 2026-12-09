@@ -1,0 +1,37 @@
+name: Publish the v12-fix code dataset to Kaggle
+
+on:
+  workflow_dispatch:
+    inputs:
+      message:
+        description: "Version note"
+        default: "v12 fix code"
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install --quiet --upgrade kaggle six
+      - name: Create or version shyamgoparaju/triad-sc-v12-fix (private)
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          MSG: ${{ inputs.message }}
+        run: |
+          [ -z "$KAGGLE_API_TOKEN" ] && unset KAGGLE_API_TOKEN
+          [ -z "$KAGGLE_KEY" ] && unset KAGGLE_KEY KAGGLE_USERNAME
+          sha256sum kaggle/v12fix/v12_src.zip
+          if kaggle datasets status shyamgoparaju/triad-sc-v12-fix >/dev/null 2>&1; then
+            kaggle datasets version -p kaggle/v12fix -m "$MSG"
+          else
+            kaggle datasets create -p kaggle/v12fix
+          fi
