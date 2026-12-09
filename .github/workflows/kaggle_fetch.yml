@@ -1,0 +1,44 @@
+name: Fetch small Kaggle outputs (diagnostics)
+
+on:
+  workflow_dispatch:
+    inputs:
+      kernel:
+        description: "Kernel ref, e.g. shyamgoparaju/v12-w1-serial-m5-b"
+        required: true
+      pattern:
+        description: "Regex of output files to fetch (small text files only)"
+        default: '(\.csv|\.json|\.log|\.txt|\.md)$'
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install --quiet --upgrade kaggle six
+      - name: Download
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+          KREF: ${{ inputs.kernel }}
+          KPAT: ${{ inputs.pattern }}
+        run: |
+          [ -z "$KAGGLE_API_TOKEN" ] && unset KAGGLE_API_TOKEN
+          [ -z "$KAGGLE_KEY" ] && unset KAGGLE_KEY KAGGLE_USERNAME
+          mkdir -p out
+          kaggle kernels output "$KREF" -p out --file-pattern "$KPAT"
+          find out -type f -size +20M -delete
+          find out -type f | head -200
+          du -sh out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kaggle-output
+          path: out
+          retention-days: 3
