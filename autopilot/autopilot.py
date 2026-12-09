@@ -58,7 +58,7 @@ def my_kernels():
     lines = [l for l in out.splitlines() if l.strip()]
     if rc != 0 or not lines or not lines[0].lower().startswith("ref"):
         # never act on an empty list: that could start a second copy of a notebook that is already running
-        sys.exit("STOP: 'kaggle kernels list' failed (are the KAGGLE_USERNAME / KAGGLE_KEY secrets set?):\n" + out[:400])
+        sys.exit("STOP: 'kaggle kernels list' failed (are the KAGGLE_USERNAME / KAGGLE_KEY secrets set?):\n" + out[-1500:])
     import csv
     for r in csv.DictReader(lines):
         rows[r["ref"]] = r.get("title", "")
