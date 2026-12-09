@@ -4,8 +4,9 @@
  "max_active": 5,
  "max_errors": 2,
  "queue": [
+  "dev2_serial_m5",
+  "dev2_grid_m5",
   "dev_serial_m5",
-  "dev_grid_m5",
   "w1_willems_fm",
   "w1_willems_m5",
   "w1_grid_fm",
@@ -25,15 +26,18 @@
   "w3_lomo_outage",
   "w3_lomo_spike",
   "w3_bh4",
-  "w3_bh9"
+  "w3_bh9",
+  "dev_grid_m5"
  ],
  "parked_note": "9 Dec: v12 failed rule V12 on serial_m5; the method is being fixed. serial_fm and waves 2-3 parked so their slots stay free for the development runs. Move keys back into queue to resume.",
  "datasets": {
   "dev_": "shyamgoparaju/triad-sc-v12-fix",
-  "fx_": "shyamgoparaju/triad-sc-v12-fix"
+  "fx_": "shyamgoparaju/triad-sc-v12-fix",
+  "dev2_": "shyamgoparaju/triad-sc-v12-fix"
  },
- "queue_note": "9 Dec: dev_* = go/no-go runs of the v12 fix on development seeds 40000-40199 (code: triad-sc-v12-fix).",
+ "queue_note": "9 Dec: dev2_* = fix attempt 2 (anchor + VAE-alarm rule + residual), go/no-go on dev seeds 40000-40199. dev_* = attempt 1 (NO-GO).",
  "priority": [
+  "dev2_",
   "dev_",
   "fx_"
  ],
