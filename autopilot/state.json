@@ -1,0 +1,173 @@
+{
+ "w1_willems_fm": {
+  "a": "shyamgoparaju/v12-w1-willems-fm",
+  "title_a": "v12_w1_willems_fm",
+  "b": "shyamgoparaju/v12-w1-willems-fm-b",
+  "current": "shyamgoparaju/v12-w1-willems-fm",
+  "sessions": 2,
+  "errors": 1,
+  "state": "running"
+ },
+ "w1_willems_m5": {
+  "a": "shyamgoparaju/v12-w1-willems-m5",
+  "title_a": "v12_w1_willems_m5",
+  "b": "shyamgoparaju/v12-w1-willems-m5-b",
+  "current": "shyamgoparaju/v12-w1-willems-m5-b",
+  "sessions": 2,
+  "errors": 0,
+  "state": "running",
+  "last_ok": "shyamgoparaju/v12-w1-willems-m5",
+  "checked": "shyamgoparaju/v12-w1-willems-m5"
+ },
+ "w1_grid_fm": {
+  "a": "shyamgoparaju/v12-w1-grid-fm",
+  "title_a": "v12_w1_grid_fm",
+  "b": "shyamgoparaju/v12-w1-grid-fm-b",
+  "current": "shyamgoparaju/v12-w1-grid-fm-b",
+  "sessions": 2,
+  "errors": 0,
+  "state": "running",
+  "last_ok": "shyamgoparaju/v12-w1-grid-fm",
+  "checked": "shyamgoparaju/v12-w1-grid-fm"
+ },
+ "w1_grid_m5": {
+  "a": "shyamgoparaju/v12-w1-grid-m5",
+  "title_a": "v12_w1_grid_m5",
+  "b": "shyamgoparaju/v12-w1-grid-m5-b",
+  "current": "shyamgoparaju/v12-w1-grid-m5-b",
+  "sessions": 2,
+  "errors": 0,
+  "state": "running",
+  "last_ok": "shyamgoparaju/v12-w1-grid-m5",
+  "checked": "shyamgoparaju/v12-w1-grid-m5"
+ },
+ "w1_serial_m5": {
+  "a": "shyamgoparaju/v12-w1-serial-m5",
+  "title_a": "v12_w1_serial_m5",
+  "b": "shyamgoparaju/v12-w1-serial-m5-b",
+  "current": "shyamgoparaju/v12-w1-serial-m5-b",
+  "sessions": 2,
+  "errors": 0,
+  "state": "running",
+  "last_ok": "shyamgoparaju/v12-w1-serial-m5",
+  "checked": "shyamgoparaju/v12-w1-serial-m5"
+ },
+ "w1_serial_fm": {
+  "a": "shyamgoparaju/v12-w1-serial-fm",
+  "title_a": "v12_w1_serial_fm",
+  "b": "shyamgoparaju/v12-w1-serial-fm-b",
+  "current": "shyamgoparaju/v12-w1-serial-fm",
+  "sessions": 1,
+  "errors": 1,
+  "state": "running",
+  "retry": true
+ },
+ "w2_ablA": {
+  "a": "shyamgoparaju/triad-sc-v12-w2-abla",
+  "title_a": "triad-sc-v12-w2-abla",
+  "b": "shyamgoparaju/triad-sc-v12-w2-abla-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w2_lam0": {
+  "a": "shyamgoparaju/triad-sc-v12-w2-lam0",
+  "title_a": "triad-sc-v12-w2-lam0",
+  "b": "shyamgoparaju/triad-sc-v12-w2-lam0-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w2_ablB": {
+  "a": "shyamgoparaju/triad-sc-v12-w2-ablb",
+  "title_a": "triad-sc-v12-w2-ablb",
+  "b": "shyamgoparaju/triad-sc-v12-w2-ablb-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w2_ablC": {
+  "a": "shyamgoparaju/triad-sc-v12-w2-ablc",
+  "title_a": "triad-sc-v12-w2-ablc",
+  "b": "shyamgoparaju/triad-sc-v12-w2-ablc-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w2_lam1": {
+  "a": "shyamgoparaju/triad-sc-v12-w2-lam1",
+  "title_a": "triad-sc-v12-w2-lam1",
+  "b": "shyamgoparaju/triad-sc-v12-w2-lam1-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w2_lam10": {
+  "a": "shyamgoparaju/triad-sc-v12-w2-lam10",
+  "title_a": "triad-sc-v12-w2-lam10",
+  "b": "shyamgoparaju/triad-sc-v12-w2-lam10-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w2_lam100": {
+  "a": "shyamgoparaju/triad-sc-v12-w2-lam100",
+  "title_a": "triad-sc-v12-w2-lam100",
+  "b": "shyamgoparaju/triad-sc-v12-w2-lam100-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w2_pid": {
+  "a": "shyamgoparaju/triad-sc-v12-w2-pid",
+  "title_a": "triad-sc-v12-w2-pid",
+  "b": "shyamgoparaju/triad-sc-v12-w2-pid-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w3_lomo_outage": {
+  "a": "shyamgoparaju/triad-sc-v12-w3-lomo-outage",
+  "title_a": "triad-sc-v12-w3-lomo-outage",
+  "b": "shyamgoparaju/triad-sc-v12-w3-lomo-outage-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w3_lomo_spike": {
+  "a": "shyamgoparaju/triad-sc-v12-w3-lomo-spike",
+  "title_a": "triad-sc-v12-w3-lomo-spike",
+  "b": "shyamgoparaju/triad-sc-v12-w3-lomo-spike-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w3_bh4": {
+  "a": "shyamgoparaju/triad-sc-v12-w3-bh4",
+  "title_a": "triad-sc-v12-w3-bh4",
+  "b": "shyamgoparaju/triad-sc-v12-w3-bh4-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "w3_bh9": {
+  "a": "shyamgoparaju/triad-sc-v12-w3-bh9",
+  "title_a": "triad-sc-v12-w3-bh9",
+  "b": "shyamgoparaju/triad-sc-v12-w3-bh9-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ }
+}
