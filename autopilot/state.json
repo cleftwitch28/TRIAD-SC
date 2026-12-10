@@ -3,12 +3,12 @@
   "a": "shyamgoparaju/v12-w1-willems-fm",
   "title_a": "v12_w1_willems_fm",
   "b": "shyamgoparaju/v12-w1-willems-fm-b",
-  "current": "shyamgoparaju/v12-w1-willems-fm-b",
-  "sessions": 3,
+  "current": "shyamgoparaju/v12-w1-willems-fm",
+  "sessions": 4,
   "errors": 1,
   "state": "running",
-  "last_ok": "shyamgoparaju/v12-w1-willems-fm",
-  "checked": "shyamgoparaju/v12-w1-willems-fm"
+  "last_ok": "shyamgoparaju/v12-w1-willems-fm-b",
+  "checked": "shyamgoparaju/v12-w1-willems-fm-b"
  },
  "w1_willems_m5": {
   "a": "shyamgoparaju/v12-w1-willems-m5",
@@ -210,9 +210,9 @@
   "current": "shyamgoparaju/triad-sc-v12-dev2-grid-m5-b",
   "sessions": 2,
   "errors": 0,
-  "state": "running",
-  "last_ok": "shyamgoparaju/triad-sc-v12-dev2-grid-m5",
-  "checked": "shyamgoparaju/triad-sc-v12-dev2-grid-m5"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-dev2-grid-m5-b",
+  "checked": "shyamgoparaju/triad-sc-v12-dev2-grid-m5-b"
  },
  "v13dev_serial_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v13dev-serial-m5",
