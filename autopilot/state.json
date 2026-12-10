@@ -207,10 +207,12 @@
   "a": "shyamgoparaju/triad-sc-v12-dev2-grid-m5",
   "title_a": "triad-sc-v12-dev2-grid-m5",
   "b": "shyamgoparaju/triad-sc-v12-dev2-grid-m5-b",
-  "current": "shyamgoparaju/triad-sc-v12-dev2-grid-m5",
-  "sessions": 1,
+  "current": "shyamgoparaju/triad-sc-v12-dev2-grid-m5-b",
+  "sessions": 2,
   "errors": 0,
-  "state": "running"
+  "state": "running",
+  "last_ok": "shyamgoparaju/triad-sc-v12-dev2-grid-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-dev2-grid-m5"
  },
  "v13dev_serial_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v13dev-serial-m5",
