@@ -4,6 +4,8 @@
  "max_active": 5,
  "max_errors": 2,
  "queue": [
+  "v131dev_serial_m5",
+  "v131dev_grid_m5",
   "v13dev_serial_m5",
   "v13dev_grid_m5",
   "dev2_serial_m5",
@@ -37,10 +39,14 @@
   "fx_": "shyamgoparaju/triad-sc-v12-fix",
   "dev2_": "shyamgoparaju/triad-sc-v12-fix",
   "v13dev_": "shyamgoparaju/triad-sc-v13",
-  "v13_": "shyamgoparaju/triad-sc-v13"
+  "v13_": "shyamgoparaju/triad-sc-v13",
+  "v131dev_": "shyamgoparaju/triad-sc-v13",
+  "v131_": "shyamgoparaju/triad-sc-v13"
  },
- "queue_note": "10 Dec: version 13 (advance warnings + warning-aware heuristic + residual DRL, rule V13). v13dev_* = go/no-go on dev seeds 40000-40199; v13_* (confirmation, seeds 51000-51199) are queued only after the go-ahead.",
+ "queue_note": "10 Dec: v13.1 (rule V13.1 = V13 with recovery margin 0.05) go/no-go runs first; v13dev_* = v13 go/no-go (serial: 3/5).",
  "priority": [
+  "v131dev_",
+  "v131_",
   "v13dev_",
   "v13_",
   "dev2_",
