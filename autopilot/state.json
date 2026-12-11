@@ -262,37 +262,45 @@
   "a": "shyamgoparaju/triad-sc-v12-v131-serial-m5",
   "title_a": "triad-sc-v12-v131-serial-m5",
   "b": "shyamgoparaju/triad-sc-v12-v131-serial-m5-b",
-  "current": "shyamgoparaju/triad-sc-v12-v131-serial-m5",
-  "sessions": 1,
+  "current": "shyamgoparaju/triad-sc-v12-v131-serial-m5-b",
+  "sessions": 2,
   "errors": 0,
-  "state": "running"
+  "state": "running",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v131-serial-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-v131-serial-m5"
  },
  "v131_grid_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v131-grid-m5",
   "title_a": "triad-sc-v12-v131-grid-m5",
   "b": "shyamgoparaju/triad-sc-v12-v131-grid-m5-b",
-  "current": "shyamgoparaju/triad-sc-v12-v131-grid-m5",
-  "sessions": 1,
+  "current": "shyamgoparaju/triad-sc-v12-v131-grid-m5-b",
+  "sessions": 2,
   "errors": 0,
-  "state": "running"
+  "state": "running",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v131-grid-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-v131-grid-m5"
  },
  "v131_willems_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v131-willems-fm",
   "title_a": "triad-sc-v12-v131-willems-fm",
   "b": "shyamgoparaju/triad-sc-v12-v131-willems-fm-b",
-  "current": "shyamgoparaju/triad-sc-v12-v131-willems-fm",
-  "sessions": 1,
+  "current": "shyamgoparaju/triad-sc-v12-v131-willems-fm-b",
+  "sessions": 2,
   "errors": 0,
-  "state": "running"
+  "state": "running",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v131-willems-fm",
+  "checked": "shyamgoparaju/triad-sc-v12-v131-willems-fm"
  },
  "v131_grid_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v131-grid-fm",
   "title_a": "triad-sc-v12-v131-grid-fm",
   "b": "shyamgoparaju/triad-sc-v12-v131-grid-fm-b",
-  "current": "shyamgoparaju/triad-sc-v12-v131-grid-fm",
-  "sessions": 1,
+  "current": "shyamgoparaju/triad-sc-v12-v131-grid-fm-b",
+  "sessions": 2,
   "errors": 0,
-  "state": "running"
+  "state": "running",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v131-grid-fm",
+  "checked": "shyamgoparaju/triad-sc-v12-v131-grid-fm"
  },
  "v131_serial_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v131-serial-fm",

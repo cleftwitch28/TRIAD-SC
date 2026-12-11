@@ -1,4 +1,17 @@
 # v12 autopilot log (newest first)
+- 2026-12-11 23:40 UTC tick: {'running': 5, 'waiting': 1, 'done': 12}; slots used 5/5
+- 2026-12-11 23:40 UTC pushed shyamgoparaju/triad-sc-v12-v131-grid-fm-b (v131_grid_fm) inputs ['shyamgoparaju/triad-sc-v12-v131-grid-fm']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-grid-fm-b
+- 2026-12-11 23:40 UTC pushed shyamgoparaju/triad-sc-v12-v131-willems-fm-b (v131_willems_fm) inputs ['shyamgoparaju/triad-sc-v12-v131-willems-fm']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-willems-fm-b
+- 2026-12-11 23:40 UTC pushed shyamgoparaju/triad-sc-v12-v131-grid-m5-b (v131_grid_m5) inputs ['shyamgoparaju/triad-sc-v12-v131-grid-m5']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-grid-m5-b
+- 2026-12-11 23:40 UTC pushed shyamgoparaju/triad-sc-v12-v131-serial-m5-b (v131_serial_m5) inputs ['shyamgoparaju/triad-sc-v12-v131-serial-m5']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-serial-m5-b
+- 2026-12-11 23:40 UTC v131_grid_fm: shyamgoparaju/triad-sc-v12-v131-grid-fm complete but its driver.log could not be read - continuing anyway
+- 2026-12-11 23:40 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v131-grid-fm: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
+- 2026-12-11 23:40 UTC v131_willems_fm: shyamgoparaju/triad-sc-v12-v131-willems-fm complete but its driver.log could not be read - continuing anyway
+- 2026-12-11 23:40 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v131-willems-fm: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
 - 2026-12-11 18:46 UTC tick: {'running': 5, 'waiting': 1, 'done': 12}; slots used 5/5
 - 2026-12-11 18:46 UTC pushed shyamgoparaju/triad-sc-v12-v131-serial-fm (v131_serial_fm) inputs []: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-serial-fm
 - 2026-12-11 18:46 UTC v131dev_grid_m5: DONE after 2 session(s) (shyamgoparaju/triad-sc-v12-v131dev-grid-m5-b)
