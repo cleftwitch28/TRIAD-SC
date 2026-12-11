@@ -3,12 +3,12 @@
   "a": "shyamgoparaju/v12-w1-willems-fm",
   "title_a": "v12_w1_willems_fm",
   "b": "shyamgoparaju/v12-w1-willems-fm-b",
-  "current": "shyamgoparaju/v12-w1-willems-fm",
-  "sessions": 4,
+  "current": "shyamgoparaju/v12-w1-willems-fm-b",
+  "sessions": 5,
   "errors": 1,
   "state": "running",
-  "last_ok": "shyamgoparaju/v12-w1-willems-fm-b",
-  "checked": "shyamgoparaju/v12-w1-willems-fm-b"
+  "last_ok": "shyamgoparaju/v12-w1-willems-fm",
+  "checked": "shyamgoparaju/v12-w1-willems-fm"
  },
  "w1_willems_m5": {
   "a": "shyamgoparaju/v12-w1-willems-m5",
@@ -221,13 +221,35 @@
   "current": "shyamgoparaju/triad-sc-v12-v13dev-serial-m5",
   "sessions": 1,
   "errors": 0,
-  "state": "running"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v13dev-serial-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-v13dev-serial-m5"
  },
  "v13dev_grid_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v13dev-grid-m5",
   "title_a": "triad-sc-v12-v13dev-grid-m5",
   "b": "shyamgoparaju/triad-sc-v12-v13dev-grid-m5-b",
   "current": "shyamgoparaju/triad-sc-v12-v13dev-grid-m5",
+  "sessions": 1,
+  "errors": 0,
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v13dev-grid-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-v13dev-grid-m5"
+ },
+ "v131dev_serial_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-v131dev-serial-m5",
+  "title_a": "triad-sc-v12-v131dev-serial-m5",
+  "b": "shyamgoparaju/triad-sc-v12-v131dev-serial-m5-b",
+  "current": "shyamgoparaju/triad-sc-v12-v131dev-serial-m5",
+  "sessions": 1,
+  "errors": 0,
+  "state": "running"
+ },
+ "v131dev_grid_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-v131dev-grid-m5",
+  "title_a": "triad-sc-v12-v131dev-grid-m5",
+  "b": "shyamgoparaju/triad-sc-v12-v131dev-grid-m5-b",
+  "current": "shyamgoparaju/triad-sc-v12-v131dev-grid-m5",
   "sessions": 1,
   "errors": 0,
   "state": "running"
