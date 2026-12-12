@@ -330,5 +330,77 @@
   "sessions": 1,
   "errors": 0,
   "state": "running"
+ },
+ "v14p_serial_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-v14p-serial-m5",
+  "title_a": "triad-sc-v12-v14p-serial-m5",
+  "b": "shyamgoparaju/triad-sc-v12-v14p-serial-m5-b",
+  "current": "shyamgoparaju/triad-sc-v12-v14p-serial-m5",
+  "sessions": 1,
+  "errors": 0,
+  "state": "running"
+ },
+ "v14p_grid_fm": {
+  "a": "shyamgoparaju/triad-sc-v12-v14p-grid-fm",
+  "title_a": "triad-sc-v12-v14p-grid-fm",
+  "b": "shyamgoparaju/triad-sc-v12-v14p-grid-fm-b",
+  "current": "shyamgoparaju/triad-sc-v12-v14p-grid-fm",
+  "sessions": 1,
+  "errors": 0,
+  "state": "running"
+ },
+ "v14p_willems_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-v14p-willems-m5",
+  "title_a": "triad-sc-v12-v14p-willems-m5",
+  "b": "shyamgoparaju/triad-sc-v12-v14p-willems-m5-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "v14p_willems_fm": {
+  "a": "shyamgoparaju/triad-sc-v12-v14p-willems-fm",
+  "title_a": "triad-sc-v12-v14p-willems-fm",
+  "b": "shyamgoparaju/triad-sc-v12-v14p-willems-fm-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "v14_serial_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-v14-serial-m5",
+  "title_a": "triad-sc-v12-v14-serial-m5",
+  "b": "shyamgoparaju/triad-sc-v12-v14-serial-m5-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "v14_grid_fm": {
+  "a": "shyamgoparaju/triad-sc-v12-v14-grid-fm",
+  "title_a": "triad-sc-v12-v14-grid-fm",
+  "b": "shyamgoparaju/triad-sc-v12-v14-grid-fm-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "v14_willems_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-v14-willems-m5",
+  "title_a": "triad-sc-v12-v14-willems-m5",
+  "b": "shyamgoparaju/triad-sc-v12-v14-willems-m5-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
+ },
+ "v14_willems_fm": {
+  "a": "shyamgoparaju/triad-sc-v12-v14-willems-fm",
+  "title_a": "triad-sc-v12-v14-willems-fm",
+  "b": "shyamgoparaju/triad-sc-v12-v14-willems-fm-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
  }
 }
