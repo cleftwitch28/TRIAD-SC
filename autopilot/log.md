@@ -1,4 +1,17 @@
 # v12 autopilot log (newest first)
+- 2026-12-12 10:56 UTC tick: {'running': 5, 'waiting': 1, 'done': 12}; slots used 5/5
+- 2026-12-12 10:56 UTC DRY RUN: would push shyamgoparaju/triad-sc-v12-v131-serial-fm (v12_v131_serial_fm.ipynb) with inputs ['shyamgoparaju/triad-sc-v12-v131-serial-fm-b']
+- 2026-12-12 10:56 UTC DRY RUN: would push shyamgoparaju/triad-sc-v12-v131-grid-fm (v12_v131_grid_fm.ipynb) with inputs ['shyamgoparaju/triad-sc-v12-v131-grid-fm-b']
+- 2026-12-12 10:56 UTC DRY RUN: would push shyamgoparaju/triad-sc-v12-v131-willems-fm (v12_v131_willems_fm.ipynb) with inputs ['shyamgoparaju/triad-sc-v12-v131-willems-fm-b']
+- 2026-12-12 10:56 UTC DRY RUN: would push shyamgoparaju/triad-sc-v12-v131-serial-m5 (v12_v131_serial_m5.ipynb) with inputs ['shyamgoparaju/triad-sc-v12-v131-serial-m5-b']
+- 2026-12-12 10:56 UTC v131_serial_fm: shyamgoparaju/triad-sc-v12-v131-serial-fm-b complete but its driver.log could not be read - continuing anyway
+- 2026-12-12 10:56 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v131-serial-fm-b: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
+- 2026-12-12 10:56 UTC v131_grid_fm: shyamgoparaju/triad-sc-v12-v131-grid-fm-b complete but its driver.log could not be read - continuing anyway
+- 2026-12-12 10:56 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v131-grid-fm-b: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
 - 2026-12-12 08:25 UTC tick: {'running': 5, 'waiting': 1, 'done': 12}; slots used 5/5
 - 2026-12-12 08:25 UTC pushed shyamgoparaju/triad-sc-v12-v131-serial-fm-b (v131_serial_fm) inputs ['shyamgoparaju/triad-sc-v12-v131-serial-fm']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-serial-fm-b
 - 2026-12-12 08:25 UTC pushed shyamgoparaju/triad-sc-v12-v131-serial-m5-b (v131_serial_m5) inputs ['shyamgoparaju/triad-sc-v12-v131-serial-m5']: Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-serial-m5-b
