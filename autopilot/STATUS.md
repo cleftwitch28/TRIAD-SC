@@ -2,6 +2,7 @@
 
 | notebook | state | sessions | current kernel |
 |---|---|---|---|
+| tgpt_hellaswag | waiting | 0 | - |
 | v14p_serial_m5 | done | 1 | shyamgoparaju/triad-sc-v12-v14p-serial-m5 |
 | v14p_grid_fm | done | 1 | shyamgoparaju/triad-sc-v12-v14p-grid-fm |
 | v14p_willems_m5 | done | 1 | shyamgoparaju/triad-sc-v12-v14p-willems-m5 |

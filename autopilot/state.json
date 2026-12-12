@@ -412,5 +412,14 @@
   "sessions": 0,
   "errors": 0,
   "state": "waiting"
+ },
+ "tgpt_hellaswag": {
+  "a": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag",
+  "title_a": "triad-sc-v12-tgpt-hellaswag",
+  "b": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
  }
 }
