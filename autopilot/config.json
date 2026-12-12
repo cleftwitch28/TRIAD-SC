@@ -4,8 +4,8 @@
   "max_active": 5,
   "max_errors": 2,
   "queue": [
+    "v132dev_grid_m5",
     "v131_serial_m5",
-    "v131_grid_m5",
     "v131_willems_fm",
     "v131_grid_fm",
     "v131_serial_fm",
@@ -37,9 +37,10 @@
     "w3_lomo_spike",
     "w3_bh4",
     "w3_bh9",
-    "dev_grid_m5"
+    "dev_grid_m5",
+    "v131_grid_m5"
   ],
-  "parked_note": "9 Dec: v12 failed rule V12 on serial_m5; the method is being fixed. serial_fm and waves 2-3 parked so their slots stay free for the development runs. Move keys back into queue to resume.",
+  "parked_note": "12 Dec (Shyam): v131_grid_m5 stopped after the v13.1 grid_m5 development NO-GO (0/5), before it evaluated any scenario; reported as stopped. 9 Dec: v12 failed rule V12 on serial_m5; the method is being fixed. serial_fm and waves 2-3 parked so their slots stay free for the development runs. Move keys back into queue to resume.",
   "datasets": {
     "dev_": "shyamgoparaju/triad-sc-v12-fix",
     "fx_": "shyamgoparaju/triad-sc-v12-fix",
@@ -47,10 +48,13 @@
     "v13dev_": "shyamgoparaju/triad-sc-v13",
     "v13_": "shyamgoparaju/triad-sc-v13",
     "v131dev_": "shyamgoparaju/triad-sc-v13",
-    "v131_": "shyamgoparaju/triad-sc-v13"
+    "v131_": "shyamgoparaju/triad-sc-v13",
+    "v132dev_": "shyamgoparaju/triad-sc-v132",
+    "v132_": "shyamgoparaju/triad-sc-v132"
   },
-  "queue_note": "11 Dec (Shyam): v13.1 confirmation queued, rule V13.1 (sha256 ac9ebe72...), fresh seeds 51000-51199, 2M steps; they take free slots after v131dev_grid_m5. 10 Dec: v13.1 (rule V13.1 = V13 with recovery margin 0.05) go/no-go runs first; v13dev_* = v13 go/no-go (serial: 3/5).",
+  "queue_note": "12 Dec (Shyam): v13.2 grid_m5 go/no-go first. 11 Dec (Shyam): v13.1 confirmation queued, rule V13.1 (sha256 ac9ebe72...), fresh seeds 51000-51199, 2M steps; they take free slots after v131dev_grid_m5. 10 Dec: v13.1 (rule V13.1 = V13 with recovery margin 0.05) go/no-go runs first; v13dev_* = v13 go/no-go (serial: 3/5).",
   "priority": [
+    "v132dev_",
     "v131dev_",
     "v131_",
     "v13dev_",
@@ -59,5 +63,11 @@
     "dev_",
     "fx_"
   ],
-  "priority_note": "9 Dec (Shyam): dev runs of the v12 fix get free slots before wave-1 continuations."
+  "priority_note": "9 Dec (Shyam): dev runs of the v12 fix get free slots before wave-1 continuations.",
+  "first_inputs": {
+    "v132dev_grid_m5": [
+      "shyamgoparaju/triad-sc-v12-v131dev-grid-m5-b"
+    ]
+  },
+  "first_inputs_note": "12 Dec: v132dev_grid_m5 trains nothing; it re-selects v131dev_grid_m5's trained models (rule V13.2) and evaluates on 1000 dev scenarios."
 }
