@@ -4,6 +4,10 @@
   "max_active": 5,
   "max_errors": 2,
   "queue": [
+    "v14p_serial_m5",
+    "v14p_grid_fm",
+    "v14p_willems_m5",
+    "v14p_willems_fm",
     "v132dev_grid_m5",
     "v131_willems_fm",
     "v131_willems_m5",
@@ -18,7 +22,11 @@
     "w1_willems_m5",
     "w1_grid_fm",
     "w1_grid_m5",
-    "w1_serial_m5"
+    "w1_serial_m5",
+    "v14_serial_m5",
+    "v14_grid_fm",
+    "v14_willems_m5",
+    "v14_willems_fm"
   ],
   "parked": [
     "w1_serial_fm",
@@ -50,13 +58,17 @@
     "v131dev_": "shyamgoparaju/triad-sc-v13",
     "v131_": "shyamgoparaju/triad-sc-v13",
     "v132dev_": "shyamgoparaju/triad-sc-v132",
-    "v132_": "shyamgoparaju/triad-sc-v132"
+    "v132_": "shyamgoparaju/triad-sc-v132",
+    "v14p_": "shyamgoparaju/triad-sc-v14",
+    "v14_": "shyamgoparaju/triad-sc-v14"
   },
-  "queue_note": "12 Dec (Shyam): v13.2 grid_m5 go/no-go first. 11 Dec (Shyam): v13.1 confirmation queued, rule V13.1 (sha256 ac9ebe72...), fresh seeds 51000-51199, 2M steps; they take free slots after v131dev_grid_m5. 10 Dec: v13.1 (rule V13.1 = V13 with recovery margin 0.05) go/no-go runs first; v13dev_* = v13 go/no-go (serial: 3/5).",
+  "queue_note": "12 Dec (Shyam: go): v14 - primary B6 confirmations (no training) first, DRL over B6 after. 12 Dec (Shyam): v13.2 grid_m5 go/no-go first. 11 Dec (Shyam): v13.1 confirmation queued, rule V13.1 (sha256 ac9ebe72...), fresh seeds 51000-51199, 2M steps; they take free slots after v131dev_grid_m5. 10 Dec: v13.1 (rule V13.1 = V13 with recovery margin 0.05) go/no-go runs first; v13dev_* = v13 go/no-go (serial: 3/5).",
   "priority": [
+    "v14p_",
+    "v131_",
+    "v14_",
     "v132dev_",
     "v131dev_",
-    "v131_",
     "v13dev_",
     "v13_",
     "dev2_",
