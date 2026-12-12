@@ -1,0 +1,7 @@
+{"_note": "rule V14 (confirm_rule_v14.md): catch-up per pipeline, chosen 12 Dec 2026 on seeds 41000-41199 by the fixed criterion (cost one-sided up95 < half the H1 margin, mean rec_elig < 0, then lowest rec_elig); grid a in {2,4,8} x {ret,all} at k=1.05, and for pipelines where none qualified a in {0.5,1,2} x k in {1.5,2,3} x {ret,all}. Script: v14_dev_tools/catchsel.py, catchsel2.py.",
+ "serial_m5": {"a": 4, "nodes": "ret", "k": 1.05},
+ "serial_fm": {"a": 8, "nodes": "ret", "k": 1.05},
+ "grid_m5": {"a": 1, "nodes": "all", "k": 2.0},
+ "grid_fm": {"a": 2, "nodes": "all", "k": 1.05},
+ "willems_m5": {"a": 1, "nodes": "all", "k": 3.0},
+ "willems_fm": {"a": 2, "nodes": "all", "k": 2.0}}

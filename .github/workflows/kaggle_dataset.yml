@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       which:
-        description: "Folder under kaggle/ to publish (v12fix -> triad-sc-v12-fix, v13 -> triad-sc-v13, v132 -> triad-sc-v132)"
+        description: "Folder under kaggle/ to publish (v12fix -> triad-sc-v12-fix, v13 -> triad-sc-v13, v132 -> triad-sc-v132, v14 -> triad-sc-v14)"
         default: "v13"
       message:
         description: "Version note"
@@ -33,7 +33,7 @@ jobs:
         run: |
           [ -z "$KAGGLE_API_TOKEN" ] && unset KAGGLE_API_TOKEN
           [ -z "$KAGGLE_KEY" ] && unset KAGGLE_KEY KAGGLE_USERNAME
-          case "$WHICH" in v12fix|v13|v132) ;; *) echo "unknown folder $WHICH"; exit 1;; esac
+          case "$WHICH" in v12fix|v13|v132|v14) ;; *) echo "unknown folder $WHICH"; exit 1;; esac
           D="kaggle/$WHICH"
           ID=$(python3 -c "import json;print(json.load(open('$D/dataset-metadata.json'))['id'])")
           sha256sum "$D"/*.zip
