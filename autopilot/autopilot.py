@@ -187,7 +187,8 @@ def main():
             break
         s = st[key]
         if kind == "n":
-            if push(key, s["a"], s["title_a"], [], f"v12_{key}.ipynb"):
+            first = CFG.get("first_inputs", {}).get(key, [])   # e.g. trained models of an earlier run to re-evaluate
+            if push(key, s["a"], s["title_a"], first, f"v12_{key}.ipynb"):
                 if not DRY:
                     s.update(current=s["a"], sessions=1, state="running")
                 free -= 1
