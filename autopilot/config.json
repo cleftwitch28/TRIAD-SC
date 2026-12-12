@@ -5,9 +5,7 @@
   "max_errors": 2,
   "queue": [
     "v132dev_grid_m5",
-    "v131_serial_m5",
     "v131_willems_fm",
-    "v131_grid_fm",
     "v131_serial_fm",
     "v131_willems_m5",
     "v131dev_serial_m5",
@@ -38,9 +36,11 @@
     "w3_bh4",
     "w3_bh9",
     "dev_grid_m5",
-    "v131_grid_m5"
+    "v131_grid_m5",
+    "v131_serial_m5",
+    "v131_grid_fm"
   ],
-  "parked_note": "12 Dec (Shyam): v131_grid_m5 stopped after the v13.1 grid_m5 development NO-GO (0/5), before it evaluated any scenario; reported as stopped. 9 Dec: v12 failed rule V12 on serial_m5; the method is being fixed. serial_fm and waves 2-3 parked so their slots stay free for the development runs. Move keys back into queue to resume.",
+  "parked_note": "12 Dec: v131_serial_m5 and v131_grid_fm have their confirmation verdicts (verdict_v12_conf2.txt: FAIL 1/5 and FAIL 0/5); only the post-hoc analysis part ('multiverse') then crashes (missing *_conf_arrays.npz), so continuing them only wastes sessions. 12 Dec (Shyam): v131_grid_m5 stopped after the v13.1 grid_m5 development NO-GO (0/5), before it evaluated any scenario; reported as stopped. 9 Dec: v12 failed rule V12 on serial_m5; the method is being fixed. serial_fm and waves 2-3 parked so their slots stay free for the development runs. Move keys back into queue to resume.",
   "datasets": {
     "dev_": "shyamgoparaju/triad-sc-v12-fix",
     "fx_": "shyamgoparaju/triad-sc-v12-fix",
