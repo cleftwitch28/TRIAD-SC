@@ -4,6 +4,7 @@
   "max_active": 5,
   "max_errors": 2,
   "queue": [
+    "tgpt_hellaswag",
     "v14p_serial_m5",
     "v14p_grid_fm",
     "v14p_willems_m5",
@@ -60,10 +61,12 @@
     "v132dev_": "shyamgoparaju/triad-sc-v132",
     "v132_": "shyamgoparaju/triad-sc-v132",
     "v14p_": "shyamgoparaju/triad-sc-v14",
-    "v14_": "shyamgoparaju/triad-sc-v14"
+    "v14_": "shyamgoparaju/triad-sc-v14",
+    "tgpt_": "shyamgoparaju/triad-gpt"
   },
   "queue_note": "12 Dec (Shyam: go): v14 - primary B6 confirmations (no training) first, DRL over B6 after. 12 Dec (Shyam): v13.2 grid_m5 go/no-go first. 11 Dec (Shyam): v13.1 confirmation queued, rule V13.1 (sha256 ac9ebe72...), fresh seeds 51000-51199, 2M steps; they take free slots after v131dev_grid_m5. 10 Dec: v13.1 (rule V13.1 = V13 with recovery margin 0.05) go/no-go runs first; v13dev_* = v13 go/no-go (serial: 3/5).",
   "priority": [
+    "tgpt_",
     "v14p_",
     "v131_",
     "v14_",
@@ -81,5 +84,10 @@
       "shyamgoparaju/triad-sc-v12-v131dev-grid-m5-b"
     ]
   },
-  "first_inputs_note": "12 Dec: v132dev_grid_m5 trains nothing; it re-selects v131dev_grid_m5's trained models (rule V13.2) and evaluates on 1000 dev scenarios."
+  "first_inputs_note": "12 Dec: v132dev_grid_m5 trains nothing; it re-selects v131dev_grid_m5's trained models (rule V13.2) and evaluates on 1000 dev scenarios.",
+  "gpu_prefixes": [
+    "tgpt_"
+  ],
+  "gpu_shape": "NvidiaTeslaT4",
+  "gpu_note": "12 Dec: TRIAD-GPT evaluation on Kaggle GPU (T4), internet on. Needs Shyam's private dataset shyamgoparaju/triad-gpt with triadgpt_code.zip and ckpt_latest.pt (pretrained 355M, step 8,121)."
 }

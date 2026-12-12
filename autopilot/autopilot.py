@@ -120,6 +120,8 @@ def push(key, ref, title, sources, template):
                 "kernel_type": "notebook", "is_private": True, "enable_gpu": False, "enable_tpu": False,
                 "enable_internet": False, "dataset_sources": [dataset_for(key)], "kernel_sources": sources,
                 "competition_sources": [], "model_sources": []}
+        if key.startswith(tuple(CFG.get("gpu_prefixes", []))):     # 12 Dec: TRIAD-GPT jobs need a GPU and internet
+            meta.update(enable_gpu=True, enable_internet=True, machine_shape=CFG.get("gpu_shape", "NvidiaTeslaT4"))
         json.dump(meta, open(os.path.join(d, "kernel-metadata.json"), "w"), indent=1)
         if DRY:
             log(f"DRY RUN: would push {ref} ({template}) with inputs {sources}")
