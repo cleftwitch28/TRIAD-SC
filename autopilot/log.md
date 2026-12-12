@@ -1,4 +1,13 @@
 # v12 autopilot log (newest first)
+- 2026-12-12 12:39 UTC tick: {'waiting': 2, 'running': 4, 'done': 12}; slots used 5/5
+- 2026-12-12 12:39 UTC DRY RUN: would push shyamgoparaju/triad-sc-v12-v132dev-grid-m5 (v12_v132dev_grid_m5.ipynb) with inputs ['shyamgoparaju/triad-sc-v12-v131dev-grid-m5-b']
+- 2026-12-12 12:39 UTC DRY RUN: would push shyamgoparaju/triad-sc-v12-v131-serial-fm-b (v12_v131_serial_fm.ipynb) with inputs ['shyamgoparaju/triad-sc-v12-v131-serial-fm']
+- 2026-12-12 12:39 UTC DRY RUN: would push shyamgoparaju/triad-sc-v12-v131-grid-fm-b (v12_v131_grid_fm.ipynb) with inputs ['shyamgoparaju/triad-sc-v12-v131-grid-fm']
+- 2026-12-12 12:39 UTC DRY RUN: would push shyamgoparaju/triad-sc-v12-v131-serial-m5-b (v12_v131_serial_m5.ipynb) with inputs ['shyamgoparaju/triad-sc-v12-v131-serial-m5']
+- 2026-12-12 12:39 UTC v131_serial_fm: shyamgoparaju/triad-sc-v12-v131-serial-fm complete but its driver.log could not be read - continuing anyway
+- 2026-12-12 12:39 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v131-serial-fm: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
 - 2026-12-12 10:59 UTC tick: {'running': 5, 'waiting': 1, 'done': 12}; slots used 5/5
 - 2026-12-12 10:59 UTC pushed shyamgoparaju/triad-sc-v12-v131-serial-fm (v131_serial_fm) inputs ['shyamgoparaju/triad-sc-v12-v131-serial-fm-b']: Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-serial-fm
 - 2026-12-12 10:59 UTC pushed shyamgoparaju/triad-sc-v12-v131-grid-fm (v131_grid_fm) inputs ['shyamgoparaju/triad-sc-v12-v131-grid-fm-b']: Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-grid-fm
