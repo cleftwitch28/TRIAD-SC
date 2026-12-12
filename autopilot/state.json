@@ -329,7 +329,9 @@
   "current": "shyamgoparaju/triad-sc-v12-v132dev-grid-m5",
   "sessions": 1,
   "errors": 0,
-  "state": "running"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v132dev-grid-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-v132dev-grid-m5"
  },
  "v14p_serial_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v14p-serial-m5",
@@ -338,7 +340,9 @@
   "current": "shyamgoparaju/triad-sc-v12-v14p-serial-m5",
   "sessions": 1,
   "errors": 0,
-  "state": "running"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v14p-serial-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-v14p-serial-m5"
  },
  "v14p_grid_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v14p-grid-fm",
@@ -347,34 +351,36 @@
   "current": "shyamgoparaju/triad-sc-v12-v14p-grid-fm",
   "sessions": 1,
   "errors": 0,
-  "state": "running"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v14p-grid-fm",
+  "checked": "shyamgoparaju/triad-sc-v12-v14p-grid-fm"
  },
  "v14p_willems_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v14p-willems-m5",
   "title_a": "triad-sc-v12-v14p-willems-m5",
   "b": "shyamgoparaju/triad-sc-v12-v14p-willems-m5-b",
-  "current": null,
-  "sessions": 0,
+  "current": "shyamgoparaju/triad-sc-v12-v14p-willems-m5",
+  "sessions": 1,
   "errors": 0,
-  "state": "waiting"
+  "state": "running"
  },
  "v14p_willems_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v14p-willems-fm",
   "title_a": "triad-sc-v12-v14p-willems-fm",
   "b": "shyamgoparaju/triad-sc-v12-v14p-willems-fm-b",
-  "current": null,
-  "sessions": 0,
+  "current": "shyamgoparaju/triad-sc-v12-v14p-willems-fm",
+  "sessions": 1,
   "errors": 0,
-  "state": "waiting"
+  "state": "running"
  },
  "v14_serial_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v14-serial-m5",
   "title_a": "triad-sc-v12-v14-serial-m5",
   "b": "shyamgoparaju/triad-sc-v12-v14-serial-m5-b",
-  "current": null,
-  "sessions": 0,
+  "current": "shyamgoparaju/triad-sc-v12-v14-serial-m5",
+  "sessions": 1,
   "errors": 0,
-  "state": "waiting"
+  "state": "running"
  },
  "v14_grid_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v14-grid-fm",
