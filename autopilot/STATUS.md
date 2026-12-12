@@ -2,7 +2,7 @@
 
 | notebook | state | sessions | current kernel |
 |---|---|---|---|
-| v131_serial_m5 | running | 2 | shyamgoparaju/triad-sc-v12-v131-serial-m5-b |
+| v131_serial_m5 | running | 3 | shyamgoparaju/triad-sc-v12-v131-serial-m5 |
 | v131_grid_m5 | running | 2 | shyamgoparaju/triad-sc-v12-v131-grid-m5-b |
 | v131_willems_fm | running | 2 | shyamgoparaju/triad-sc-v12-v131-willems-fm-b |
 | v131_grid_fm | running | 2 | shyamgoparaju/triad-sc-v12-v131-grid-fm-b |

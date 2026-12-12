@@ -262,12 +262,12 @@
   "a": "shyamgoparaju/triad-sc-v12-v131-serial-m5",
   "title_a": "triad-sc-v12-v131-serial-m5",
   "b": "shyamgoparaju/triad-sc-v12-v131-serial-m5-b",
-  "current": "shyamgoparaju/triad-sc-v12-v131-serial-m5-b",
-  "sessions": 2,
+  "current": "shyamgoparaju/triad-sc-v12-v131-serial-m5",
+  "sessions": 3,
   "errors": 0,
   "state": "running",
-  "last_ok": "shyamgoparaju/triad-sc-v12-v131-serial-m5",
-  "checked": "shyamgoparaju/triad-sc-v12-v131-serial-m5"
+  "last_ok": "shyamgoparaju/triad-sc-v12-v131-serial-m5-b",
+  "checked": "shyamgoparaju/triad-sc-v12-v131-serial-m5-b"
  },
  "v131_grid_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v131-grid-m5",
