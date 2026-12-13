@@ -317,12 +317,12 @@
   "a": "shyamgoparaju/triad-sc-v12-v131-willems-m5",
   "title_a": "triad-sc-v12-v131-willems-m5",
   "b": "shyamgoparaju/triad-sc-v12-v131-willems-m5-b",
-  "current": "shyamgoparaju/triad-sc-v12-v131-willems-m5-b",
-  "sessions": 4,
+  "current": "shyamgoparaju/triad-sc-v12-v131-willems-m5",
+  "sessions": 5,
   "errors": 0,
   "state": "running",
-  "last_ok": "shyamgoparaju/triad-sc-v12-v131-willems-m5",
-  "checked": "shyamgoparaju/triad-sc-v12-v131-willems-m5"
+  "last_ok": "shyamgoparaju/triad-sc-v12-v131-willems-m5-b",
+  "checked": "shyamgoparaju/triad-sc-v12-v131-willems-m5-b"
  },
  "v132dev_grid_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v132dev-grid-m5",
@@ -457,6 +457,8 @@
   "current": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag3",
   "sessions": 1,
   "errors": 0,
-  "state": "running"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag3",
+  "checked": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag3"
  }
 }
