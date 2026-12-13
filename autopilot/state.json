@@ -386,44 +386,48 @@
   "current": "shyamgoparaju/triad-sc-v12-v14-serial-m5-b",
   "sessions": 2,
   "errors": 0,
-  "state": "running",
-  "last_ok": "shyamgoparaju/triad-sc-v12-v14-serial-m5",
-  "checked": "shyamgoparaju/triad-sc-v12-v14-serial-m5"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v14-serial-m5-b",
+  "checked": "shyamgoparaju/triad-sc-v12-v14-serial-m5-b"
  },
  "v14_grid_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v14-grid-fm",
   "title_a": "triad-sc-v12-v14-grid-fm",
   "b": "shyamgoparaju/triad-sc-v12-v14-grid-fm-b",
-  "current": "shyamgoparaju/triad-sc-v12-v14-grid-fm",
-  "sessions": 1,
+  "current": "shyamgoparaju/triad-sc-v12-v14-grid-fm-b",
+  "sessions": 2,
   "errors": 0,
-  "state": "running"
+  "state": "running",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v14-grid-fm",
+  "checked": "shyamgoparaju/triad-sc-v12-v14-grid-fm"
  },
  "v14_willems_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v14-willems-m5",
   "title_a": "triad-sc-v12-v14-willems-m5",
   "b": "shyamgoparaju/triad-sc-v12-v14-willems-m5-b",
-  "current": "shyamgoparaju/triad-sc-v12-v14-willems-m5",
-  "sessions": 1,
+  "current": "shyamgoparaju/triad-sc-v12-v14-willems-m5-b",
+  "sessions": 2,
   "errors": 0,
-  "state": "running"
+  "state": "running",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v14-willems-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-v14-willems-m5"
  },
  "v14_willems_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v14-willems-fm",
   "title_a": "triad-sc-v12-v14-willems-fm",
   "b": "shyamgoparaju/triad-sc-v12-v14-willems-fm-b",
-  "current": null,
-  "sessions": 0,
+  "current": "shyamgoparaju/triad-sc-v12-v14-willems-fm",
+  "sessions": 1,
   "errors": 0,
-  "state": "waiting"
+  "state": "running"
  },
  "tgpt_hellaswag": {
   "a": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag",
   "title_a": "triad-sc-v12-tgpt-hellaswag",
   "b": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag-b",
-  "current": null,
-  "sessions": 0,
+  "current": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag",
+  "sessions": 1,
   "errors": 0,
-  "state": "waiting"
+  "state": "running"
  }
 }
