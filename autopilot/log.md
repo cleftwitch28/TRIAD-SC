@@ -1,4 +1,11 @@
 # v12 autopilot log (newest first)
+- 2026-12-13 03:12 UTC tick: {'waiting': 2, 'done': 17, 'running': 5}; slots used 5/5
+- 2026-12-13 03:12 UTC pushed shyamgoparaju/triad-sc-v12-v14-serial-m5-b (v14_serial_m5) inputs ['shyamgoparaju/triad-sc-v12-v14-serial-m5']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v14-serial-m5-b
+- 2026-12-13 03:12 UTC pushed shyamgoparaju/triad-sc-v12-v131-willems-fm (v131_willems_fm) inputs ['shyamgoparaju/triad-sc-v12-v131-willems-fm-b']: Kernel version 4 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-willems-fm
+- 2026-12-13 03:12 UTC v14_serial_m5: shyamgoparaju/triad-sc-v12-v14-serial-m5 complete but its driver.log could not be read - continuing anyway
+- 2026-12-13 03:12 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v14-serial-m5: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
 - 2026-12-13 00:30 UTC tick: {'waiting': 2, 'done': 17, 'running': 5}; slots used 5/5
 - 2026-12-13 00:30 UTC pushed shyamgoparaju/triad-sc-v12-v131-willems-fm-b (v131_willems_fm) inputs ['shyamgoparaju/triad-sc-v12-v131-willems-fm']: Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v131-willems-fm-b
 - 2026-12-13 00:05 UTC tick: {'waiting': 2, 'done': 17, 'running': 5}; slots used 5/5
