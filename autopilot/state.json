@@ -429,5 +429,14 @@
   "sessions": 2,
   "errors": 1,
   "state": "running"
+ },
+ "tgpt_sft2": {
+  "a": "shyamgoparaju/triad-sc-v12-tgpt-sft2",
+  "title_a": "triad-sc-v12-tgpt-sft2",
+  "b": "shyamgoparaju/triad-sc-v12-tgpt-sft2-b",
+  "current": null,
+  "sessions": 0,
+  "errors": 0,
+  "state": "waiting"
  }
 }
