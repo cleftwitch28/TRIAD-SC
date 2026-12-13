@@ -5,6 +5,7 @@
   "max_errors": 2,
   "queue": [
     "tgpt_hellaswag",
+    "tgpt_sft2",
     "v14p_serial_m5",
     "v14p_grid_fm",
     "v14p_willems_m5",
@@ -89,5 +90,11 @@
     "tgpt_"
   ],
   "gpu_shape": "NvidiaTeslaT4",
-  "gpu_note": "12 Dec: TRIAD-GPT evaluation on Kaggle GPU (T4), internet on. Needs Shyam's private dataset shyamgoparaju/triad-gpt with triadgpt_code.zip and ckpt_latest.pt (pretrained 355M, step 8,121)."
+  "gpu_note": "12 Dec: TRIAD-GPT evaluation on Kaggle GPU (T4), internet on. Needs Shyam's private dataset shyamgoparaju/triad-gpt with triadgpt_code.zip and ckpt_latest.pt (pretrained 355M, step 8,121).",
+  "extra_datasets": {
+    "tgpt_sft2": [
+      "shyamgoparaju/triad-gpt-code"
+    ]
+  },
+  "extra_datasets_note": "13 Dec: tgpt_sft2 also needs Shyam's private dataset triad-gpt-code (triadgpt_code_v2.zip, uploaded by pipeline\\\\02_upload_code_to_kaggle.bat)."
 }

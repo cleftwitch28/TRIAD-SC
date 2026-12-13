@@ -111,6 +111,11 @@ def dataset_for(key):
     return CFG["dataset"]
 
 
+def extra_datasets(key):
+    """More datasets for one notebook: config "extra_datasets" maps a key (or key prefix) to a list (13 Dec: TRIAD-GPT v2 code)."""
+    return [ds for pre, lst in CFG.get("extra_datasets", {}).items() if key.startswith(pre) for ds in lst]
+
+
 def push(key, ref, title, sources, template):
     """Push one session (a new version of kernel `ref`) that runs notebook `template` with `sources` attached."""
     d = tempfile.mkdtemp(prefix="kpush_")
@@ -118,7 +123,7 @@ def push(key, ref, title, sources, template):
         shutil.copy(os.path.join(NB_DIR, template), os.path.join(d, "notebook.ipynb"))
         meta = {"id": ref, "title": title, "code_file": "notebook.ipynb", "language": "python",
                 "kernel_type": "notebook", "is_private": True, "enable_gpu": False, "enable_tpu": False,
-                "enable_internet": False, "dataset_sources": [dataset_for(key)], "kernel_sources": sources,
+                "enable_internet": False, "dataset_sources": [dataset_for(key)] + extra_datasets(key), "kernel_sources": sources,
                 "competition_sources": [], "model_sources": []}
         if key.startswith(tuple(CFG.get("gpu_prefixes", []))):     # 12 Dec: TRIAD-GPT jobs need a GPU and internet
             meta.update(enable_gpu=True, enable_internet=True, machine_shape=CFG.get("gpu_shape", "NvidiaTeslaT4"))
