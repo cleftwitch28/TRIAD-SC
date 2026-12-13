@@ -1,4 +1,12 @@
 # v12 autopilot log (newest first)
+- 2026-12-13 17:20 UTC tick: {'running': 5, 'waiting': 1, 'done': 18}; slots used 5/5
+- 2026-12-13 17:20 UTC pushed shyamgoparaju/triad-sc-v12-v14-willems-fm-b (v14_willems_fm) inputs ['shyamgoparaju/triad-sc-v12-v14-willems-fm']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v14-willems-fm-b
+- 2026-12-13 17:20 UTC pushed shyamgoparaju/triad-sc-v12-v14-willems-m5 (v14_willems_m5) inputs ['shyamgoparaju/triad-sc-v12-v14-willems-m5-b']: Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v14-willems-m5
+- 2026-12-13 17:20 UTC pushed shyamgoparaju/triad-sc-v12-v14-grid-fm (v14_grid_fm) inputs ['shyamgoparaju/triad-sc-v12-v14-grid-fm-b']: Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v14-grid-fm
+- 2026-12-13 17:20 UTC v14_willems_fm: shyamgoparaju/triad-sc-v12-v14-willems-fm complete but its driver.log could not be read - continuing anyway
+- 2026-12-13 17:20 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v14-willems-fm: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
 - 2026-12-13 15:57 UTC tick: {'running': 5, 'waiting': 1, 'done': 18}; slots used 5/5
 - 2026-12-13 14:20 UTC tick: {'running': 5, 'waiting': 1, 'done': 18}; slots used 5/5
 - 2026-12-13 14:20 UTC pushed shyamgoparaju/triad-sc-v12-tgpt-hellaswag2 (tgpt_hellaswag2) inputs []: Kernel version 3 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-tgpt-hellaswag2

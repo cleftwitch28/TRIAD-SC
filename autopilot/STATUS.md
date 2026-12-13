@@ -23,6 +23,6 @@
 | w1_grid_m5 | done | 2 | shyamgoparaju/v12-w1-grid-m5-b |
 | w1_serial_m5 | done | 2 | shyamgoparaju/v12-w1-serial-m5-b |
 | v14_serial_m5 | done | 2 | shyamgoparaju/triad-sc-v12-v14-serial-m5-b |
-| v14_grid_fm | running | 2 | shyamgoparaju/triad-sc-v12-v14-grid-fm-b |
-| v14_willems_m5 | running | 2 | shyamgoparaju/triad-sc-v12-v14-willems-m5-b |
-| v14_willems_fm | running | 1 | shyamgoparaju/triad-sc-v12-v14-willems-fm |
+| v14_grid_fm | running | 3 | shyamgoparaju/triad-sc-v12-v14-grid-fm |
+| v14_willems_m5 | running | 3 | shyamgoparaju/triad-sc-v12-v14-willems-m5 |
+| v14_willems_fm | running | 2 | shyamgoparaju/triad-sc-v12-v14-willems-fm-b |
