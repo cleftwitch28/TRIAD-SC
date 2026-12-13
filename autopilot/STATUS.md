@@ -2,7 +2,7 @@
 
 | notebook | state | sessions | current kernel |
 |---|---|---|---|
-| tgpt_hellaswag | running | 2 | shyamgoparaju/triad-sc-v12-tgpt-hellaswag |
+| tgpt_hellaswag | running | 3 | shyamgoparaju/triad-sc-v12-tgpt-hellaswag |
 | tgpt_sft2 | waiting | 0 | - |
 | v14p_serial_m5 | done | 1 | shyamgoparaju/triad-sc-v12-v14p-serial-m5 |
 | v14p_grid_fm | done | 1 | shyamgoparaju/triad-sc-v12-v14p-grid-fm |

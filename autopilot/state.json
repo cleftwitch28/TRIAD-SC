@@ -426,8 +426,8 @@
   "title_a": "triad-sc-v12-tgpt-hellaswag",
   "b": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag-b",
   "current": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag",
-  "sessions": 2,
-  "errors": 1,
+  "sessions": 3,
+  "errors": 2,
   "state": "running"
  },
  "tgpt_sft2": {
