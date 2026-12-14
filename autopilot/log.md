@@ -1,4 +1,17 @@
 # v12 autopilot log (newest first)
+- 2026-12-14 15:05 UTC tick: {'done': 25, 'running': 2}; slots used 2/5
+- 2026-12-14 15:05 UTC pushed shyamgoparaju/triad-sc-v12-v14x-willems-fm-b (v14x_willems_fm) inputs ['shyamgoparaju/triad-sc-v12-v14x-willems-fm']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v14x-willems-fm-b
+- 2026-12-14 15:05 UTC pushed shyamgoparaju/triad-sc-v12-v14x-willems-m5-b (v14x_willems_m5) inputs ['shyamgoparaju/triad-sc-v12-v14x-willems-m5']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v14x-willems-m5-b
+- 2026-12-14 15:05 UTC v14x_willems_fm: shyamgoparaju/triad-sc-v12-v14x-willems-fm complete but its driver.log could not be read - continuing anyway
+- 2026-12-14 15:05 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v14x-willems-fm: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
+- 2026-12-14 15:05 UTC v14x_willems_m5: shyamgoparaju/triad-sc-v12-v14x-willems-m5 complete but its driver.log could not be read - continuing anyway
+- 2026-12-14 15:05 UTC   could not download the outputs of shyamgoparaju/triad-sc-v12-v14x-willems-m5: 429 Client Error: Too Many Requests for url: https://api.kaggle.com/v1/kernels.KernelsApiService/ListKernelSessionOutput
+
+You have been rate limited. Wait a little while before retrying.
+- 2026-12-14 15:05 UTC v14x_grid_fm: DONE after 1 session(s) (shyamgoparaju/triad-sc-v12-v14x-grid-fm)
+- 2026-12-14 15:05 UTC v14x_serial_m5: DONE after 1 session(s) (shyamgoparaju/triad-sc-v12-v14x-serial-m5)
 - 2026-12-14 12:41 UTC tick: {'done': 23, 'running': 4}; slots used 4/5
 - 2026-12-14 12:41 UTC pushed shyamgoparaju/triad-sc-v12-v14x-willems-fm (v14x_willems_fm) inputs ['shyamgoparaju/triad-sc-v12-v14-willems-fm']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v14x-willems-fm
 - 2026-12-14 12:41 UTC pushed shyamgoparaju/triad-sc-v12-v14x-willems-m5 (v14x_willems_m5) inputs ['shyamgoparaju/triad-sc-v12-v14-willems-m5']: Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/shyamgoparaju/triad-sc-v12-v14x-willems-m5

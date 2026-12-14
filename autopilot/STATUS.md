@@ -25,7 +25,7 @@
 | v14_grid_fm | done | 3 | shyamgoparaju/triad-sc-v12-v14-grid-fm |
 | v14_willems_m5 | done | 3 | shyamgoparaju/triad-sc-v12-v14-willems-m5 |
 | v14_willems_fm | done | 3 | shyamgoparaju/triad-sc-v12-v14-willems-fm |
-| v14x_serial_m5 | running | 1 | shyamgoparaju/triad-sc-v12-v14x-serial-m5 |
-| v14x_grid_fm | running | 1 | shyamgoparaju/triad-sc-v12-v14x-grid-fm |
-| v14x_willems_m5 | running | 1 | shyamgoparaju/triad-sc-v12-v14x-willems-m5 |
-| v14x_willems_fm | running | 1 | shyamgoparaju/triad-sc-v12-v14x-willems-fm |
+| v14x_serial_m5 | done | 1 | shyamgoparaju/triad-sc-v12-v14x-serial-m5 |
+| v14x_grid_fm | done | 1 | shyamgoparaju/triad-sc-v12-v14x-grid-fm |
+| v14x_willems_m5 | running | 2 | shyamgoparaju/triad-sc-v12-v14x-willems-m5-b |
+| v14x_willems_fm | running | 2 | shyamgoparaju/triad-sc-v12-v14x-willems-fm-b |
