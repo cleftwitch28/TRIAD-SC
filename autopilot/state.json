@@ -320,9 +320,9 @@
   "current": "shyamgoparaju/triad-sc-v12-v131-willems-m5",
   "sessions": 11,
   "errors": 0,
-  "state": "running",
-  "last_ok": "shyamgoparaju/triad-sc-v12-v131-willems-m5-b",
-  "checked": "shyamgoparaju/triad-sc-v12-v131-willems-m5-b"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v131-willems-m5",
+  "checked": "shyamgoparaju/triad-sc-v12-v131-willems-m5"
  },
  "v132dev_grid_m5": {
   "a": "shyamgoparaju/triad-sc-v12-v132dev-grid-m5",
@@ -460,5 +460,41 @@
   "state": "done",
   "last_ok": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag3",
   "checked": "shyamgoparaju/triad-sc-v12-tgpt-hellaswag3"
+ },
+ "v14x_serial_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-v14x-serial-m5",
+  "title_a": "triad-sc-v12-v14x-serial-m5",
+  "b": "shyamgoparaju/triad-sc-v12-v14x-serial-m5-b",
+  "current": "shyamgoparaju/triad-sc-v12-v14x-serial-m5",
+  "sessions": 1,
+  "errors": 0,
+  "state": "running"
+ },
+ "v14x_grid_fm": {
+  "a": "shyamgoparaju/triad-sc-v12-v14x-grid-fm",
+  "title_a": "triad-sc-v12-v14x-grid-fm",
+  "b": "shyamgoparaju/triad-sc-v12-v14x-grid-fm-b",
+  "current": "shyamgoparaju/triad-sc-v12-v14x-grid-fm",
+  "sessions": 1,
+  "errors": 0,
+  "state": "running"
+ },
+ "v14x_willems_m5": {
+  "a": "shyamgoparaju/triad-sc-v12-v14x-willems-m5",
+  "title_a": "triad-sc-v12-v14x-willems-m5",
+  "b": "shyamgoparaju/triad-sc-v12-v14x-willems-m5-b",
+  "current": "shyamgoparaju/triad-sc-v12-v14x-willems-m5",
+  "sessions": 1,
+  "errors": 0,
+  "state": "running"
+ },
+ "v14x_willems_fm": {
+  "a": "shyamgoparaju/triad-sc-v12-v14x-willems-fm",
+  "title_a": "triad-sc-v12-v14x-willems-fm",
+  "b": "shyamgoparaju/triad-sc-v12-v14x-willems-fm-b",
+  "current": "shyamgoparaju/triad-sc-v12-v14x-willems-fm",
+  "sessions": 1,
+  "errors": 0,
+  "state": "running"
  }
 }
