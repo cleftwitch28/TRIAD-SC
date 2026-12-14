@@ -50,9 +50,13 @@
     "v131_willems_fm",
     "tgpt_hellaswag",
     "tgpt_hellaswag2",
-    "tgpt_sft2"
+    "tgpt_sft2",
+    "v14x_serial_m5",
+    "v14x_grid_fm",
+    "v14x_willems_m5",
+    "v14x_willems_fm"
   ],
-  "parked_note": "14 Dec: tgpt_sft2 done on Colab instead (dev results in Drive triadgpt_colab; rule picks v1 + constrained). 13 Dec night: tgpt_hellaswag2 -> tgpt_hellaswag3. Cause of every HellaSwag error found (Colab traceback): the pretraining checkpoint's config holds extra keys (run_name ...) and GPTConfig(**config) raised TypeError. 13 Dec: tgpt_hellaswag replaced by tgpt_hellaswag2 (no `datasets` package, zip-or-folder input, progress + error files); the old one errored twice with no readable log. 13 Dec: v131_willems_fm verdict written 12 Dec 16:27 UTC (RULE V13.1 PASS 5/5, H4 shown); later sessions only crash in the post-hoc analysis. 12 Dec: v131_serial_fm verdict written (FAIL 0/5); parked for the same post-hoc analysis crash. 12 Dec: v131_serial_m5 and v131_grid_fm have their confirmation verdicts (verdict_v12_conf2.txt: FAIL 1/5 and FAIL 0/5); only the post-hoc analysis part ('multiverse') then crashes (missing *_conf_arrays.npz), so continuing them only wastes sessions. 12 Dec (Shyam): v131_grid_m5 stopped after the v13.1 grid_m5 development NO-GO (0/5), before it evaluated any scenario; reported as stopped. 9 Dec: v12 failed rule V12 on serial_m5; the method is being fixed. serial_fm and waves 2-3 parked so their slots stay free for the development runs. Move keys back into queue to resume.",
+  "parked_note": "14 Dec: v14x_* (descriptive held-out/stress/case evaluation of v14's trained models) parked until Shyam moves them into the queue, after v14_willems_fm is done and the v14x dataset is published. 14 Dec: tgpt_sft2 done on Colab instead (dev results in Drive triadgpt_colab; rule picks v1 + constrained). 13 Dec night: tgpt_hellaswag2 -> tgpt_hellaswag3. Cause of every HellaSwag error found (Colab traceback): the pretraining checkpoint's config holds extra keys (run_name ...) and GPTConfig(**config) raised TypeError. 13 Dec: tgpt_hellaswag replaced by tgpt_hellaswag2 (no `datasets` package, zip-or-folder input, progress + error files); the old one errored twice with no readable log. 13 Dec: v131_willems_fm verdict written 12 Dec 16:27 UTC (RULE V13.1 PASS 5/5, H4 shown); later sessions only crash in the post-hoc analysis. 12 Dec: v131_serial_fm verdict written (FAIL 0/5); parked for the same post-hoc analysis crash. 12 Dec: v131_serial_m5 and v131_grid_fm have their confirmation verdicts (verdict_v12_conf2.txt: FAIL 1/5 and FAIL 0/5); only the post-hoc analysis part ('multiverse') then crashes (missing *_conf_arrays.npz), so continuing them only wastes sessions. 12 Dec (Shyam): v131_grid_m5 stopped after the v13.1 grid_m5 development NO-GO (0/5), before it evaluated any scenario; reported as stopped. 9 Dec: v12 failed rule V12 on serial_m5; the method is being fixed. serial_fm and waves 2-3 parked so their slots stay free for the development runs. Move keys back into queue to resume.",
   "datasets": {
     "dev_": "shyamgoparaju/triad-sc-v12-fix",
     "fx_": "shyamgoparaju/triad-sc-v12-fix",
@@ -65,7 +69,8 @@
     "v132_": "shyamgoparaju/triad-sc-v132",
     "v14p_": "shyamgoparaju/triad-sc-v14",
     "v14_": "shyamgoparaju/triad-sc-v14",
-    "tgpt_": "shyamgoparaju/triad-gpt"
+    "tgpt_": "shyamgoparaju/triad-gpt",
+    "v14x_": "shyamgoparaju/triad-sc-v14x"
   },
   "queue_note": "12 Dec (Shyam: go): v14 - primary B6 confirmations (no training) first, DRL over B6 after. 12 Dec (Shyam): v13.2 grid_m5 go/no-go first. 11 Dec (Shyam): v13.1 confirmation queued, rule V13.1 (sha256 ac9ebe72...), fresh seeds 51000-51199, 2M steps; they take free slots after v131dev_grid_m5. 10 Dec: v13.1 (rule V13.1 = V13 with recovery margin 0.05) go/no-go runs first; v13dev_* = v13 go/no-go (serial: 3/5).",
   "priority": [
@@ -73,6 +78,7 @@
     "v14p_",
     "v131_",
     "v14_",
+    "v14x_",
     "v132dev_",
     "v131dev_",
     "v13dev_",
@@ -85,9 +91,21 @@
   "first_inputs": {
     "v132dev_grid_m5": [
       "shyamgoparaju/triad-sc-v12-v131dev-grid-m5-b"
+    ],
+    "v14x_serial_m5": [
+      "shyamgoparaju/triad-sc-v12-v14-serial-m5-b"
+    ],
+    "v14x_grid_fm": [
+      "shyamgoparaju/triad-sc-v12-v14-grid-fm"
+    ],
+    "v14x_willems_m5": [
+      "shyamgoparaju/triad-sc-v12-v14-willems-m5"
+    ],
+    "v14x_willems_fm": [
+      "shyamgoparaju/triad-sc-v12-v14-willems-fm"
     ]
   },
-  "first_inputs_note": "12 Dec: v132dev_grid_m5 trains nothing; it re-selects v131dev_grid_m5's trained models (rule V13.2) and evaluates on 1000 dev scenarios.",
+  "first_inputs_note": "12 Dec: v132dev_grid_m5 trains nothing; it re-selects v131dev_grid_m5's trained models (rule V13.2) and evaluates on 1000 dev scenarios. 14 Dec: v14x_* train nothing; they re-evaluate v14_*'s trained models (descriptive). willems_fm input = the kernel finishing v14_willems_fm (check it is that run's final output before queuing).",
   "gpu_prefixes": [
     "tgpt_"
   ],

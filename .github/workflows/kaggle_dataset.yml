@@ -33,7 +33,7 @@ jobs:
         run: |
           [ -z "$KAGGLE_API_TOKEN" ] && unset KAGGLE_API_TOKEN
           [ -z "$KAGGLE_KEY" ] && unset KAGGLE_KEY KAGGLE_USERNAME
-          case "$WHICH" in v12fix|v13|v132|v14) ;; *) echo "unknown folder $WHICH"; exit 1;; esac
+          case "$WHICH" in v12fix|v13|v132|v14|v14x) ;; *) echo "unknown folder $WHICH"; exit 1;; esac
           D="kaggle/$WHICH"
           ID=$(python3 -c "import json;print(json.load(open('$D/dataset-metadata.json'))['id'])")
           sha256sum "$D"/*.zip
