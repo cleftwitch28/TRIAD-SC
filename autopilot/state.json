@@ -490,9 +490,9 @@
   "current": "shyamgoparaju/triad-sc-v12-v14x-willems-m5-b",
   "sessions": 2,
   "errors": 0,
-  "state": "running",
-  "last_ok": "shyamgoparaju/triad-sc-v12-v14x-willems-m5",
-  "checked": "shyamgoparaju/triad-sc-v12-v14x-willems-m5"
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v14x-willems-m5-b",
+  "checked": "shyamgoparaju/triad-sc-v12-v14x-willems-m5-b"
  },
  "v14x_willems_fm": {
   "a": "shyamgoparaju/triad-sc-v12-v14x-willems-fm",
@@ -501,8 +501,9 @@
   "current": "shyamgoparaju/triad-sc-v12-v14x-willems-fm-b",
   "sessions": 2,
   "errors": 0,
-  "state": "running",
-  "last_ok": "shyamgoparaju/triad-sc-v12-v14x-willems-fm",
-  "checked": "shyamgoparaju/triad-sc-v12-v14x-willems-fm"
- }
+  "state": "done",
+  "last_ok": "shyamgoparaju/triad-sc-v12-v14x-willems-fm-b",
+  "checked": "shyamgoparaju/triad-sc-v12-v14x-willems-fm-b"
+ },
+ "_summary": "2026-12-14 18:08 UTC"
 }
