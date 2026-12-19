@@ -1,0 +1,18 @@
+{
+ "gpt2": {
+  "params": 124439808,
+  "n": 10042,
+  "acc": 0.28888667596096396,
+  "acc_norm": 0.3121888070105557,
+  "minutes": 13.2
+ },
+ "gpt2-medium": {
+  "params": 354823168,
+  "n": 10042,
+  "acc": 0.33320055765783707,
+  "acc_norm": 0.3943437562238598,
+  "minutes": 14.5
+ },
+ "note": "zero-shot, lm-eval-harness style preprocessing, length normalisation by bytes; identical to v12_tgpt_hellaswag3; run locally with throttling (sleep/temperature pauses do not change scores)",
+ "device": "NVIDIA GeForce RTX 4050 Laptop GPU"
+}
