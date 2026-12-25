@@ -1,0 +1,9 @@
+willems_m5: 254,752 clean windows (34.4% of windows), data 1 s
+/home/claude/v15/wm15.py:33: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  loss = ((xh - x) ** 2).sum(1).mean() + beta * (0.5 * (mu_ ** 2 + lv.exp() - lv - 1)).sum(1).mean(); opt.zero_grad(set_to_none=True); loss.backward(); opt.step(); tot += float(loss) * len(q_)
+willems_m5: VAE fitted, loss 29.30, 120 s
+serial_m5: 95,532 clean windows (34.4% of windows), data 0 s
+serial_m5: VAE fitted, loss 35.14, 51 s
+grid_m5: 191,064 clean windows (34.4% of windows), data 1 s
+grid_m5: VAE fitted, loss 37.47, 89 s

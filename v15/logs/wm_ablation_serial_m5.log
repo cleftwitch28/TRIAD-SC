@@ -1,0 +1,12 @@
+splits (277440, 12, 11) 7.0 s
+final          trained 0.8457 (sd 0.0006)  withheld 0.9722 (sd 0.0013)  198 s
+  last 4       trained 0.8348 (sd 0.0009)  withheld 0.9204 (sd 0.0021)
+  maha         trained 0.6982 (sd 0.0019)  withheld 0.5591 (sd 0.0140)
+9 features     trained 0.8371 (sd 0.0010)  withheld 0.9720 (sd 0.0019)  189 s
+7 features     trained 0.8336 (sd 0.0011)  withheld 0.9501 (sd 0.0015)  191 s
+latent 8       trained 0.8236 (sd 0.0007)  withheld 0.9180 (sd 0.0007)  199 s
+beta 0         trained 0.8452 (sd 0.0015)  withheld 0.9761 (sd 0.0009)  215 s
+beta 4         trained 0.8286 (sd 0.0014)  withheld 0.9287 (sd 0.0015)  192 s
+no log         trained 0.8331 (sd 0.0015)  withheld 0.9514 (sd 0.0011)  7839 s
+all windows    trained 0.7767 (sd 0.0021)  withheld 0.9684 (sd 0.0011)  586 s
+done 9615 s
