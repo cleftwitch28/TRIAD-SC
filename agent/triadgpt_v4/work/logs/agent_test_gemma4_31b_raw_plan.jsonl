@@ -1,0 +1,700 @@
+{"text": "Report on Lagos supplier when we run B5.", "raw": "lookup_node(node=Lagos supplier, policy=B5)", "seconds": 194.5}
+{"text": "No, that is too risky for us", "raw": "reject()", "seconds": 9.37}
+{"text": "Say it so that anyone understands", "raw": "simplify()", "seconds": 7.81}
+{"text": "Rerun it with more force", "raw": "what_if(param=severity, value=0.9)", "seconds": 15.05}
+{"text": "Map the event onto our supply chain.", "raw": "show_view(view=map)", "seconds": 18.16}
+{"text": "Let us take 26%", "raw": "adjust(goal=less_stock, strength=26, site=Bremen retail)", "seconds": 19.69}
+{"text": "Which step comes after this?", "raw": "next_step()", "seconds": 17.71}
+{"text": "Our expenses should shrink", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 14.65}
+{"text": "Not that far", "raw": "adjust(goal=more_stock, strength=small, site=Wroclaw plant)", "seconds": 16.54}
+{"text": "Honestly the stock level looks exaggerated strongly", "raw": "adjust(goal=less_stock, strength=large, site=all)", "seconds": 22.02}
+{"text": "Run a check of the chosen policy in a simulated crisis", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 24.88}
+{"text": "Do you stand by that?", "raw": "sure()", "seconds": 7.9}
+{"text": "See if you can get it less exposed to shortages for at most 1% more cost", "raw": "optimise(metric=res_loss, max_cost=1)", "seconds": 14.63}
+{"text": "Set off some disruption for me", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 23.38}
+{"text": "Not at the moment", "raw": "reject()", "seconds": 7.84}
+{"text": "Give us 27% extra stock", "raw": "adjust(goal=more_stock, strength=27, site=all)", "seconds": 27.7}
+{"text": "We should stock up as soon as a warning is out slightly", "raw": "adjust(goal=stronger_warning, strength=small, site=all)", "seconds": 16.77}
+{"text": "What recovery time should I expect?", "raw": "value(metric=recovery, policy=current)", "seconds": 12.27}
+{"text": "Go with an event of your choice", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 17.45}
+{"text": "The clients are angry about delays", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 14.76}
+{"text": "Run leaner at Lagos supplier by a large amount", "raw": "adjust(goal=less_stock, strength=large, site=Lagos supplier)", "seconds": 17.37}
+{"text": "What's the policy at present?", "raw": "recap()", "seconds": 9.14}
+{"text": "Set off some disruption for me", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 18.55}
+{"text": "Do you stand by that?", "raw": "sure()", "seconds": 20.51}
+{"text": "Is our final policy a match for this disruption?", "raw": "cope(policy=current)", "seconds": 10.89}
+{"text": "hi there", "raw": "greet()", "seconds": 20.96}
+{"text": "Run leaner at Saltillo retail", "raw": "adjust(goal=less_stock, strength=medium, site=Saltillo retail)", "seconds": 17.5}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 8.1}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 8.31}
+{"text": "Good, leave it like that", "raw": "ack()", "seconds": 7.73}
+{"text": "How does B5 stand up to a disruption?", "raw": "cope(policy=B5)", "seconds": 10.3}
+{"text": "What would the peak backlog be with B5?", "raw": "value(metric=peak_backlog, policy=B5)", "seconds": 14.39}
+{"text": "Would B6 serve us better than B5?", "raw": "weigh(a=B6, b=B5)", "seconds": 25.58}
+{"text": "Send an email to our supplier", "raw": "none()", "seconds": 8.54}
+{"text": "Give me peak backlog for both B6 and B5.", "raw": "compare(metric=peak_backlog, a=B6, b=B5)", "seconds": 16.96}
+{"text": "Which step comes after this?", "raw": "next_step()", "seconds": 8.01}
+{"text": "Which was ahead on recovery time, B2 or my policy?", "raw": "compare(metric=recovery, a=B2, b=MY)", "seconds": 20.68}
+{"text": "Is what I built an improvement?", "raw": "weigh(a=MY, b=B6)", "seconds": 12.13}
+{"text": "Our management wants it less exposed to shortages, costs may rise 1% at most", "raw": "optimise(metric=res_loss, max_cost=1)", "seconds": 14.56}
+{"text": "Say it so that anyone understands", "raw": "simplify()", "seconds": 7.93}
+{"text": "How bad would a port congestion be?", "raw": "run_scenario(event=port_congestion, place=any, severity=0.6); cope(policy=current)", "seconds": 20.81}
+{"text": "Zoom in on Chittagong mill", "raw": "highlight(node=Chittagong mill)", "seconds": 19.64}
+{"text": "Help me understand B6", "raw": "explain(topic=b6)", "seconds": 9.97}
+{"text": "Run a check of the chosen policy in a simulated crisis", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 23.48}
+{"text": "The extra orders after a shortage flood our sites", "raw": "adjust(goal=weaker_catch_up, strength=medium, site=all)", "seconds": 16.54}
+{"text": "Put Bremen through an earthquake and set B6 against B2 for peak backlog", "raw": "run_scenario(event=earthquake, place=Bremen, severity=0.6); compare(metric=peak_backlog, a=B6, b=B2)", "seconds": 30.6}
+{"text": "Describe how the alarm was raised.", "raw": "explain_alarm()", "seconds": 7.94}
+{"text": "Map the event onto our supply chain.", "raw": "show_view(view=map)", "seconds": 10.3}
+{"text": "a bolder version", "raw": "adjust(goal=weaker_catch_up, strength=large, site=all)", "seconds": 16.56}
+{"text": "If resilience loss is what matters, which policy wins?", "raw": "best_policy(metric=res_loss)", "seconds": 12.38}
+{"text": "Put Ulsan through a flood of severity 0.7", "raw": "run_scenario(event=flood, place=Ulsan, severity=0.7)", "seconds": 16.48}
+{"text": "Not at the moment", "raw": "reject()", "seconds": 7.84}
+{"text": "Put China through a cyclone of severity 0.8", "raw": "run_scenario(event=cyclone, place=China, severity=0.8)", "seconds": 16.93}
+{"text": "Let me look at the decisions page", "raw": "open_page(page=decide)", "seconds": 12.13}
+{"text": "Shave 13% off our stock at Qingdao stores", "raw": "adjust(goal=less_stock, strength=13, site=Qingdao stores)", "seconds": 26.94}
+{"text": "Would my policy serve us better than B2?", "raw": "weigh(a=MY, b=B2)", "seconds": 12.43}
+{"text": "a bolder version", "raw": "adjust(goal=more_stock, strength=large, site=all)", "seconds": 14.75}
+{"text": "Coimbatore outlets as well?", "raw": "lookup_node(node=Coimbatore outlets, policy=B2)", "seconds": 14.43}
+{"text": "How is our cost doing?", "raw": "value(metric=cost, policy=current)", "seconds": 17.43}
+{"text": "Rerun it with less force", "raw": "what_if(param=severity, value=0.3)", "seconds": 22.53}
+{"text": "Add reserve stock at Coimbatore outlets by a small amount", "raw": "adjust(goal=more_stock, strength=small, site=Coimbatore outlets)", "seconds": 22.08}
+{"text": "Play a further scenario", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 19.76}
+{"text": "Put it in place", "raw": "apply()", "seconds": 7.99}
+{"text": "Add reserve stock by a small amount", "raw": "adjust(goal=more_stock, strength=small, site=all)", "seconds": 14.58}
+{"text": "Help me understand the guard", "raw": "explain(topic=guard)", "seconds": 9.95}
+{"text": "What were the consequences?", "raw": "run_summary()", "seconds": 15.65}
+{"text": "Is it a safe conclusion?", "raw": "sure()", "seconds": 7.94}
+{"text": "Once customers are waiting, order a lot extra, slightly", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 16.63}
+{"text": "Go with an event of your choice", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 20.86}
+{"text": "How does this chat work?", "raw": "explain(topic=triadgpt)", "seconds": 10.24}
+{"text": "What's the policy at present?", "raw": "recap()", "seconds": 7.78}
+{"text": "Give me resilience loss for both B5 and B6.", "raw": "value(metric=res_loss, policy=B5); value(metric=res_loss, policy=B6)", "seconds": 21.08}
+{"text": "Namaste", "raw": "greet()", "seconds": 13.01}
+{"text": "Run a check of the chosen policy in a simulated crisis", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 24.62}
+{"text": "please do a test with the final policy", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 35.05}
+{"text": "Try out the policy we settled on", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 30.34}
+{"text": "Wonderful, thank you so much for the help", "raw": "end_chat()", "seconds": 7.99}
+{"text": "My colleague trusts B6 more than B2. Is he right?", "raw": "weigh(a=B6, b=B2)", "seconds": 15.53}
+{"text": "Apply that idea to Coimbatore outlets only", "raw": "adjust(goal=more_stock, strength=medium, site=Coimbatore outlets)", "seconds": 18.5}
+{"text": "Through which links did the shock spread?", "raw": "cause_path()", "seconds": 8.89}
+{"text": "Run a check of the chosen policy in a simulated crisis", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 28.44}
+{"text": "Jump to the prepare page", "raw": "open_page(page=prepare)", "seconds": 22.05}
+{"text": "Put it in place", "raw": "apply()", "seconds": 8.11}
+{"text": "Push the recovery orders up, by a small amount", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 18.23}
+{"text": "Skip this one", "raw": "reject()", "seconds": 9.06}
+{"text": "Add reserve stock at Saltillo outlets", "raw": "adjust(goal=more_stock, strength=medium, site=Saltillo outlets)", "seconds": 18.33}
+{"text": "What's driving this?", "raw": "why()", "seconds": 8.52}
+{"text": "What's the policy at present?", "raw": "recap()", "seconds": 18.69}
+{"text": "Can I see the cost for B2?", "raw": "value(metric=cost, policy=B2)", "seconds": 13.4}
+{"text": "How does this chat work?", "raw": "explain(topic=triadgpt)", "seconds": 13.23}
+{"text": "We heard of a demand surge at Riau. Run it", "raw": "run_scenario(event=demand_surge, place=Riau, severity=0.6)", "seconds": 20.48}
+{"text": "Help me understand the knowledge graph", "raw": "explain(topic=knowledge_graph)", "seconds": 17.59}
+{"text": "Trim Saltillo outlets and build up Savannah outlets", "raw": "adjust(goal=less_stock, strength=medium, site=Saltillo outlets); adjust(goal=more_stock, strength=medium, site=Savannah outlets)", "seconds": 27.66}
+{"text": "Summarise Batam resin works for policy B2.", "raw": "lookup_node(node=Batam resin works, policy=B2)", "seconds": 15.64}
+{"text": "We want to put cost first. Your recommendation?", "raw": "recommend(priority=cost)", "seconds": 10.78}
+{"text": "Describe how the alarm was raised.", "raw": "explain_alarm()", "seconds": 8.32}
+{"text": "See if you can get it faster to recover without spending more", "raw": "optimise(metric=recovery, max_cost=0)", "seconds": 15.96}
+{"text": "Skip this one", "raw": "reject()", "seconds": 8.57}
+{"text": "Trim Savannah outlets and build up Mersin plant", "raw": "adjust(goal=less_stock, strength=medium, site=Savannah outlets); adjust(goal=more_stock, strength=medium, site=Mersin plant)", "seconds": 31.26}
+{"text": "Rerun it with less force", "raw": "what_if(param=severity, value=0.3)", "seconds": 15.99}
+{"text": "We want to put a balance of cost and recovery first. Your recommendation?", "raw": "recommend(priority=balanced)", "seconds": 11.1}
+{"text": "How well prepared is this policy for an attack?", "raw": "run_scenario(event=attack, place=any, severity=0.6); cope(policy=current)", "seconds": 20.73}
+{"text": "Can we get past this with the chosen policy?", "raw": "cope(policy=current)", "seconds": 10.74}
+{"text": "Send an email to our supplier", "raw": "none()", "seconds": 8.48}
+{"text": "Skip this one", "raw": "reject()", "seconds": 8.56}
+{"text": "What if Mexico is knocked out?", "raw": "run_scenario(event=any, place=Mexico, severity=0.6)", "seconds": 29.41}
+{"text": "What did the simulation show?", "raw": "run_summary()", "seconds": 14.92}
+{"text": "What's driving this?", "raw": "why()", "seconds": 8.51}
+{"text": "Right, do that", "raw": "apply()", "seconds": 8.41}
+{"text": "List the changes I made", "raw": "recap()", "seconds": 18.1}
+{"text": "Add reserve stock at Mersin plant, a lot", "raw": "adjust(goal=more_stock, strength=large, site=Mersin plant)", "seconds": 18.08}
+{"text": "Say it so that anyone understands", "raw": "simplify()", "seconds": 8.54}
+{"text": "Ok thanks, now most alerts turn out to be nothing, stay calmer, by a small amount", "raw": "adjust(goal=weaker_warning, strength=small, site=all)", "seconds": 18.54}
+{"text": "Wonderful, thank you so much for the help", "raw": "end_chat()", "seconds": 21.36}
+{"text": "Thanks. add reserve stock at Tampere retail, slightly", "raw": "adjust(goal=more_stock, strength=small, site=Tampere retail)", "seconds": 18.02}
+{"text": "Lift the inventory at Genoa assembly plant by 16%", "raw": "adjust(goal=more_stock, strength=16, site=Genoa assembly plant)", "seconds": 23.86}
+{"text": "Why does it turn out like that?", "raw": "why()", "seconds": 8.3}
+{"text": "Thank you, but early alerts deserve a larger order, a little", "raw": "adjust(goal=stronger_warning, strength=small, site=all)", "seconds": 18.42}
+{"text": "Give me fill rate for both B5 and B6.", "raw": "value(metric=fill_rate, policy=B5); value(metric=fill_rate, policy=B6)", "seconds": 22.74}
+{"text": "What's the takeaway?", "raw": "run_summary()", "seconds": 8.68}
+{"text": "Are we going to be alright with it?", "raw": "cope(policy=current)", "seconds": 20.93}
+{"text": "See if you can get it better at serving customers on time for at most 2% more cost", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 15.83}
+{"text": "Would B6 pull us through?", "raw": "cope(policy=B6)", "seconds": 10.87}
+{"text": "Try out the policy we settled on", "raw": "apply()", "seconds": 8.3}
+{"text": "Why does it turn out like that?", "raw": "why()", "seconds": 8.64}
+{"text": "How does B5 decide its orders?", "raw": "explain(topic=b5)", "seconds": 10.54}
+{"text": "Send an email to our supplier", "raw": "none()", "seconds": 11.54}
+{"text": "Pick out Wroclaw supplier", "raw": "highlight(node=Wroclaw supplier)", "seconds": 13.24}
+{"text": "What recovery time should I expect?", "raw": "value(metric=recovery, policy=current)", "seconds": 22.8}
+{"text": "Da Nang retail as well?", "raw": "lookup_node(node=Da Nang retail, policy=B2)", "seconds": 15.98}
+{"text": "Why does it turn out like that?", "raw": "why()", "seconds": 8.51}
+{"text": "Right, do that", "raw": "apply()", "seconds": 8.33}
+{"text": "Put China through a port congestion of severity 0.6", "raw": "run_scenario(event=port_congestion, place=China, severity=0.6)", "seconds": 18.01}
+{"text": "How about a more brutal version?", "raw": "what_if(param=severity, value=1.0)", "seconds": 15.57}
+{"text": "Pick a policy for a company that cares about a balance of cost and recovery", "raw": "recommend(priority=balanced)", "seconds": 11.29}
+{"text": "Outline the results for each policy", "raw": "run_summary()", "seconds": 9.05}
+{"text": "What do you think I should do from here?", "raw": "next_step()", "seconds": 19.28}
+{"text": "That seems right to me", "raw": "ack()", "seconds": 19.44}
+{"text": "Help me understand the override gate", "raw": "explain(topic=override)", "seconds": 11.04}
+{"text": "Wonderful, thank you so much for the help", "raw": "end_chat()", "seconds": 18.78}
+{"text": "What came out of my change?", "raw": "run_summary()", "seconds": 9.61}
+{"text": "a bolder version", "raw": "adjust(goal=less_stock, strength=medium, site=all)", "seconds": 17.04}
+{"text": "Stage a conflict", "raw": "run_scenario(event=conflict, place=any, severity=0.6)", "seconds": 19.72}
+{"text": "Switch the catch up orders to 19", "raw": "set_size(setting=catch_up, value=19)", "seconds": 15.6}
+{"text": "Send an email to our supplier", "raw": "none()", "seconds": 16.75}
+{"text": "Would the current policy get us out of this trouble?", "raw": "cope(policy=current)", "seconds": 11.11}
+{"text": "Are we going to be alright with it?", "raw": "cope(policy=current)", "seconds": 11.29}
+{"text": "Rerun it with less force", "raw": "what_if(param=severity, value=0.3)", "seconds": 25.28}
+{"text": "If cost is what matters, which policy wins?", "raw": "recommend(priority=cost)", "seconds": 21.09}
+{"text": "Give me an overview of your abilities", "raw": "help()", "seconds": 8.86}
+{"text": "Pick the strongest policy on resilience loss.", "raw": "best_policy(metric=res_loss)", "seconds": 13.95}
+{"text": "What's the policy at present?", "raw": "recap()", "seconds": 8.59}
+{"text": "Sure, why not", "raw": "apply()", "seconds": 8.63}
+{"text": "What would the resilience loss be with B6?", "raw": "value(metric=res_loss, policy=B6)", "seconds": 15.03}
+{"text": "Try out the policy we settled on", "raw": "apply()", "seconds": 8.28}
+{"text": "How does B2 stand up to a disruption?", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=B2)", "seconds": 21.59}
+{"text": "Not that far", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 17.05}
+{"text": "What's driving this?", "raw": "why()", "seconds": 8.06}
+{"text": "My colleague trusts B6 more than B5. Is he right?", "raw": "weigh(a=B6, b=B5)", "seconds": 14.9}
+{"text": "What's driving this?", "raw": "why()", "seconds": 7.88}
+{"text": "Would B5 serve us better than B6?", "raw": "weigh(a=B5, b=B6)", "seconds": 15.29}
+{"text": "No, let's skip it", "raw": "reject()", "seconds": 7.89}
+{"text": "How well prepared is this policy for an earthquake?", "raw": "run_scenario(event=earthquake, place=any, severity=0.6); cope(policy=current)", "seconds": 21.62}
+{"text": "Give me cost for both B6 and B2.", "raw": "value(metric=cost, policy=B6); value(metric=cost, policy=B2)", "seconds": 19.23}
+{"text": "Where is the backlog largest?", "raw": "worst_site()", "seconds": 8.1}
+{"text": "so the policy manages to get over this", "raw": "cope(policy=current)", "seconds": 10.45}
+{"text": "What is your reasoning?", "raw": "why()", "seconds": 8.11}
+{"text": "Throw a disruption at this policy", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.09}
+{"text": "Can you word that more easily?", "raw": "simplify()", "seconds": 8.73}
+{"text": "Drop the inventory by 14%", "raw": "adjust(goal=less_stock, strength=14, site=all)", "seconds": 16.96}
+{"text": "What's the takeaway?", "raw": "next_step()", "seconds": 7.81}
+{"text": "Let me see how our policy does in a test", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.32}
+{"text": "What cost should I expect?", "raw": "value(metric=cost, policy=current)", "seconds": 12.35}
+{"text": "Is it a safe conclusion?", "raw": "sure()", "seconds": 15.63}
+{"text": "If recovery time is what matters, which policy wins?", "raw": "best_policy(metric=recovery)", "seconds": 17.91}
+{"text": "Our management wants it cheaper without spending more", "raw": "optimise(metric=cost, max_cost=0)", "seconds": 19.25}
+{"text": "I'm not following", "raw": "simplify()", "seconds": 14.24}
+{"text": "Yes, I want that one", "raw": "apply()", "seconds": 7.8}
+{"text": "Did I make things better or worse?", "raw": "weigh(a=MY, b=B6)", "seconds": 12.38}
+{"text": "Does the policy stay strong under this pressure?", "raw": "cope(policy=current)", "seconds": 10.23}
+{"text": "Namaste", "raw": "greet()", "seconds": 7.77}
+{"text": "See if you can get it faster to recover, costs may rise 1% at most", "raw": "optimise(metric=recovery, max_cost=1)", "seconds": 23.61}
+{"text": "No, that is too risky for us", "raw": "reject()", "seconds": 7.97}
+{"text": "Tell me how B6 decides to order more.", "raw": "explain(topic=warnings)", "seconds": 10.17}
+{"text": "See if you can get it cheaper, costs may rise 2% at most", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 17.59}
+{"text": "How soon does the chain return to normal?", "raw": "value(metric=recovery, policy=current)", "seconds": 12.68}
+{"text": "What is there to do now?", "raw": "next_step()", "seconds": 7.81}
+{"text": "Rerun it with more force", "raw": "what_if(param=severity, value=0.9)", "seconds": 14.4}
+{"text": "Turn on the flow floor", "raw": "show_view(view=flow)", "seconds": 10.02}
+{"text": "What's the confidence in this?", "raw": "sure()", "seconds": 7.95}
+{"text": "Ok thanks, now once customers are waiting, order a lot extra", "raw": "adjust(goal=stronger_catch_up, strength=large, site=all)", "seconds": 16.99}
+{"text": "How can I shape the policy myself?", "raw": "explain(topic=my_policy)", "seconds": 9.97}
+{"text": "Drop the inventory by 15%", "raw": "adjust(goal=less_stock, strength=15, site=all)", "seconds": 19.84}
+{"text": "My colleague trusts B6 more than B5. Is he right?", "raw": "weigh(a=B6, b=B5)", "seconds": 14.71}
+{"text": "What is your reasoning?", "raw": "why()", "seconds": 17.66}
+{"text": "Honestly the stock level looks exaggerated a lot", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 14.57}
+{"text": "List the changes I made", "raw": "recap()", "seconds": 8.46}
+{"text": "My colleague trusts B2 more than B6. Is he right?", "raw": "weigh(a=B2, b=B6)", "seconds": 14.68}
+{"text": "List the changes I made", "raw": "recap()", "seconds": 11.0}
+{"text": "Lift the inventory by 30%", "raw": "adjust(goal=more_stock, strength=30, site=all)", "seconds": 16.81}
+{"text": "Describe how the alarm was raised.", "raw": "explain_alarm()", "seconds": 16.77}
+{"text": "What's the confidence in this?", "raw": "sure()", "seconds": 8.06}
+{"text": "Let me see how our policy does in a test", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 27.91}
+{"text": "Is our final policy a match for this disruption?", "raw": "cope(policy=current)", "seconds": 15.49}
+{"text": "What's the takeaway?", "raw": "run_summary()", "seconds": 15.58}
+{"text": "Honestly the stock level looks exaggerated strongly", "raw": "adjust(goal=less_stock, strength=large, site=all)", "seconds": 20.57}
+{"text": "Why does it turn out like that?", "raw": "why()", "seconds": 8.12}
+{"text": "Is our final policy a match for this disruption?", "raw": "cope(policy=current)", "seconds": 10.33}
+{"text": "I'm not following", "raw": "simplify()", "seconds": 7.83}
+{"text": "Bring me up to date", "raw": "recap()", "seconds": 8.21}
+{"text": "How bad would an attack be?", "raw": "run_scenario(event=attack, place=any, severity=0.6)", "seconds": 27.35}
+{"text": "No, that is too risky for us", "raw": "reject()", "seconds": 8.12}
+{"text": "Honestly the stock level looks exaggerated at Qingdao factory", "raw": "adjust(goal=less_stock, strength=medium, site=Qingdao factory)", "seconds": 25.99}
+{"text": "Let a demand surge happen", "raw": "run_scenario(event=demand_surge, place=any, severity=0.6)", "seconds": 19.94}
+{"text": "Run a check of the chosen policy in a simulated crisis", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.21}
+{"text": "Where is the backlog largest?", "raw": "worst_site()", "seconds": 8.1}
+{"text": "Our management wants it less exposed to shortages whatever it costs", "raw": "optimise(metric=res_loss, max_cost=none)", "seconds": 14.77}
+{"text": "We heard of a flood at Indonesia. Run it", "raw": "run_scenario(event=flood, place=Indonesia, severity=0.6)", "seconds": 16.49}
+{"text": "Is it a safe conclusion?", "raw": "sure()", "seconds": 8.08}
+{"text": "Who is the president?", "raw": "none()", "seconds": 18.96}
+{"text": "We want to put cost first. Your recommendation?", "raw": "recommend(priority=cost)", "seconds": 10.09}
+{"text": "Sure, why not", "raw": "apply()", "seconds": 8.07}
+{"text": "What's driving this?", "raw": "why()", "seconds": 8.2}
+{"text": "Coimbatore mill as well?", "raw": "lookup_node(node=Coimbatore mill, policy=B2)", "seconds": 16.75}
+{"text": "Would the current policy get us out of this trouble?", "raw": "cope(policy=current)", "seconds": 11.03}
+{"text": "I'm not following", "raw": "simplify()", "seconds": 14.19}
+{"text": "Alright, thank you", "raw": "end_chat()", "seconds": 18.44}
+{"text": "Pull the recovery orders down", "raw": "adjust(goal=weaker_catch_up, strength=medium, site=all)", "seconds": 16.58}
+{"text": "What is there to do now?", "raw": "next_step()", "seconds": 11.69}
+{"text": "Stage an attack", "raw": "run_scenario(event=attack, place=any, severity=0.6)", "seconds": 25.43}
+{"text": "Honestly the stock level looks exaggerated by a small amount", "raw": "adjust(goal=less_stock, strength=small, site=all)", "seconds": 14.79}
+{"text": "Pull the recovery orders down a lot", "raw": "adjust(goal=weaker_catch_up, strength=large, site=all)", "seconds": 22.87}
+{"text": "Create some trouble at Finland", "raw": "run_scenario(event=any, place=Finland, severity=0.6)", "seconds": 16.72}
+{"text": "Let me look at the decisions page", "raw": "open_page(page=decide)", "seconds": 12.44}
+{"text": "thanks, bye bye", "raw": "end_chat()", "seconds": 16.87}
+{"text": "What triggers a catch-up order?", "raw": "explain(topic=warnings)", "seconds": 10.23}
+{"text": "What if Tampere is knocked out?", "raw": "run_scenario(event=any, place=Tampere, severity=0.6)", "seconds": 19.13}
+{"text": "Rerun it with more force", "raw": "what_if(param=severity, value=0.9)", "seconds": 14.46}
+{"text": "Thank you, but we should stock up as soon as a warning is out", "raw": "adjust(goal=stronger_catch_up, strength=medium, site=all)", "seconds": 16.86}
+{"text": "Can we get past this with the chosen policy?", "raw": "cope(policy=current)", "seconds": 10.43}
+{"text": "Describe how the alarm was raised.", "raw": "explain_alarm()", "seconds": 11.05}
+{"text": "What would the peak backlog be with B6?", "raw": "value(metric=peak_backlog, policy=B6)", "seconds": 14.53}
+{"text": "What's the policy at present?", "raw": "recap()", "seconds": 7.77}
+{"text": "Play a further scenario", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 16.78}
+{"text": "Our expenses should shrink", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 14.94}
+{"text": "Would B5 serve us better than B6?", "raw": "weigh(a=B5, b=B6)", "seconds": 14.65}
+{"text": "How can I carry on?", "raw": "next_step()", "seconds": 10.87}
+{"text": "Let a port congestion happen", "raw": "run_scenario(event=port_congestion, place=any, severity=0.6)", "seconds": 17.17}
+{"text": "We should stock up as soon as a warning is out strongly", "raw": "adjust(goal=stronger_warning, strength=large, site=all)", "seconds": 26.59}
+{"text": "The clients are angry about delays", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 18.22}
+{"text": "Wonderful, thank you so much for the help", "raw": "end_chat()", "seconds": 7.79}
+{"text": "Send an email to our supplier", "raw": "none()", "seconds": 7.89}
+{"text": "What were the consequences?", "raw": "run_summary()", "seconds": 8.25}
+{"text": "Our management wants it better at serving customers on time for at most 2% more cost", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 14.8}
+{"text": "Could it be 15 percent?", "raw": "adjust(goal=less_stock, strength=15, site=all)", "seconds": 16.84}
+{"text": "Pick the strongest policy on peak backlog.", "raw": "best_policy(metric=peak_backlog)", "seconds": 12.16}
+{"text": "Thank you, but once customers are waiting, order a lot extra, by a small amount", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 19.03}
+{"text": "Our management wants it less exposed to shortages without spending more", "raw": "optimise(metric=res_loss, max_cost=0)", "seconds": 14.42}
+{"text": "My colleague trusts B5 more than B2. Is he right?", "raw": "weigh(a=B5, b=B2)", "seconds": 14.35}
+{"text": "a bolder version", "raw": "adjust(goal=more_stock, strength=large, site=all)", "seconds": 14.75}
+{"text": "Put India through a demand surge and set B5 against B6 for cost", "raw": "run_scenario(event=demand_surge, place=India, severity=0.6); compare(metric=cost, a=B5, b=B6)", "seconds": 27.89}
+{"text": "Add reserve stock at Bilbao outlets slightly", "raw": "adjust(goal=more_stock, strength=small, site=Bilbao outlets)", "seconds": 16.76}
+{"text": "Put India through an earthquake and set B5 against B6 for resilience loss", "raw": "run_scenario(event=earthquake, place=India, severity=0.6); compare(metric=res_loss, a=B5, b=B6)", "seconds": 27.72}
+{"text": "Which site takes the biggest blow?", "raw": "worst_site()", "seconds": 8.04}
+{"text": "Would B5 serve us better than B2?", "raw": "weigh(a=B5, b=B2)", "seconds": 14.63}
+{"text": "Can we get by with less money?", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 14.41}
+{"text": "Who is the president?", "raw": "none()", "seconds": 18.88}
+{"text": "Where is the backlog largest?", "raw": "worst_site()", "seconds": 8.01}
+{"text": "Okay, what's the following step?", "raw": "next_step()", "seconds": 7.98}
+{"text": "Could it be 18 percent?", "raw": "adjust(goal=less_stock, strength=18, site=all)", "seconds": 16.81}
+{"text": "Put it in place", "raw": "apply()", "seconds": 8.08}
+{"text": "Yes, I want that one", "raw": "apply()", "seconds": 7.91}
+{"text": "Would B5 serve us better than B2?", "raw": "weigh(a=B5, b=B2)", "seconds": 14.63}
+{"text": "Run leaner, strongly", "raw": "adjust(goal=less_stock, strength=large, site=all)", "seconds": 25.44}
+{"text": "fill rate as well?", "raw": "compare(metric=fill_rate, a=MY, b=B5)", "seconds": 16.72}
+{"text": "Would B6 serve us better than B5?", "raw": "weigh(a=B6, b=B5)", "seconds": 14.77}
+{"text": "Imagine Ulsan stops working", "raw": "run_scenario(event=any, place=Ulsan, severity=0.6)", "seconds": 16.84}
+{"text": "Coimbatore retail as well?", "raw": "lookup_node(node=Coimbatore retail, policy=B5)", "seconds": 16.78}
+{"text": "Keep it to Bilbao outlets", "raw": "adjust(goal=more_stock, strength=small, site=Bilbao outlets)", "seconds": 16.81}
+{"text": "Send an email to our supplier", "raw": "none()", "seconds": 8.09}
+{"text": "so the policy manages to get over this", "raw": "cope(policy=current)", "seconds": 10.42}
+{"text": "How does B6 stand up to a disruption?", "raw": "cope(policy=B6)", "seconds": 15.72}
+{"text": "We should be up and running sooner", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 18.4}
+{"text": "a gentler version", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 16.57}
+{"text": "Can we get past this with the chosen policy?", "raw": "cope(policy=current)", "seconds": 19.06}
+{"text": "Summarise Bilbao supplier for policy B2.", "raw": "lookup_node(node=Bilbao supplier, policy=B2)", "seconds": 14.63}
+{"text": "Push the recovery orders up by a large amount", "raw": "adjust(goal=stronger_catch_up, strength=large, site=all)", "seconds": 26.14}
+{"text": "Switch the warning orders to 18", "raw": "set_size(setting=warning, value=18)", "seconds": 18.72}
+{"text": "What did the simulation show?", "raw": "run_summary()", "seconds": 8.1}
+{"text": "Once customers are waiting, order a lot extra a little", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 18.9}
+{"text": "Apply that idea to Saltillo retail only", "raw": "adjust(goal=less_stock, strength=medium, site=Saltillo retail)", "seconds": 19.97}
+{"text": "Yes, I want that one", "raw": "apply()", "seconds": 8.11}
+{"text": "Thanks. honestly the stock level looks exaggerated at Tampere DC", "raw": "adjust(goal=less_stock, strength=medium, site=Tampere DC)", "seconds": 16.67}
+{"text": "Yes, I want that one", "raw": "apply()", "seconds": 10.99}
+{"text": "Let me see how our policy does in a test", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.25}
+{"text": "How is our fill rate doing?", "raw": "value(metric=fill_rate, policy=current)", "seconds": 12.44}
+{"text": "Tell me how B6 decides to order more.", "raw": "explain(topic=warnings)", "seconds": 10.04}
+{"text": "What's driving this?", "raw": "why()", "seconds": 8.01}
+{"text": "Can we get past this with the chosen policy?", "raw": "cope(policy=current)", "seconds": 10.31}
+{"text": "Map the event onto our supply chain.", "raw": "show_view(view=map)", "seconds": 13.24}
+{"text": "Fix the warning order size at 14", "raw": "set_size(setting=warning, value=14)", "seconds": 14.72}
+{"text": "something like that", "raw": "ack()", "seconds": 8.0}
+{"text": "Try out the policy we settled on", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 21.18}
+{"text": "Sure, why not", "raw": "apply()", "seconds": 8.03}
+{"text": "Can I see the recovery time for B6?", "raw": "value(metric=recovery, policy=B6)", "seconds": 21.23}
+{"text": "Do you stand by that?", "raw": "sure()", "seconds": 7.75}
+{"text": "Early alerts deserve a smaller order", "raw": "adjust(goal=weaker_warning, strength=medium, site=all)", "seconds": 19.93}
+{"text": "Is it a safe conclusion?", "raw": "sure()", "seconds": 8.13}
+{"text": "Apply that idea to Qingdao mill only", "raw": "adjust(goal=more_stock, strength=large, site=Qingdao mill)", "seconds": 17.75}
+{"text": "My colleague trusts B5 more than my policy. Is he right?", "raw": "weigh(a=B5, b=MY)", "seconds": 12.38}
+{"text": "Can we get by with less money?", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 18.82}
+{"text": "Shorten the time until we are normal again", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 14.38}
+{"text": "Which location should worry me?", "raw": "worst_site()", "seconds": 7.92}
+{"text": "Is B5 up to the job?", "raw": "cope(policy=B5)", "seconds": 14.64}
+{"text": "Let me see everything on the flat map", "raw": "show_view(view=map)", "seconds": 14.83}
+{"text": "can you do the thing", "raw": "clarify()", "seconds": 7.79}
+{"text": "Turn on the globe", "raw": "show_view(view=globe)", "seconds": 18.93}
+{"text": "Can you demonstrate a disruption?", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 16.76}
+{"text": "Is what I built an improvement?", "raw": "weigh(a=MY, b=B6)", "seconds": 15.39}
+{"text": "List the changes I made", "raw": "recap()", "seconds": 8.06}
+{"text": "The clients are angry about delays", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 14.36}
+{"text": "Rerun it with more force", "raw": "what_if(param=severity, value=0.9)", "seconds": 14.59}
+{"text": "Thanks. we should stock up as soon as a warning is out by a large amount", "raw": "adjust(goal=stronger_warning, strength=large, site=all)", "seconds": 20.07}
+{"text": "The extra orders after a shortage flood our sites", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 14.5}
+{"text": "a gentler version", "raw": "adjust(goal=weaker_warning, strength=small, site=all)", "seconds": 19.62}
+{"text": "My colleague trusts B2 more than B6. Is he right?", "raw": "weigh(a=B2, b=B6)", "seconds": 14.65}
+{"text": "Switch the catch up orders to 12", "raw": "set_size(setting=catch_up, value=12)", "seconds": 19.54}
+{"text": "Turn on the flat map", "raw": "show_view(view=map)", "seconds": 16.48}
+{"text": "Can I see the resilience loss for B6?", "raw": "value(metric=res_loss, policy=B6)", "seconds": 21.67}
+{"text": "a bolder version", "raw": "adjust(goal=weaker_catch_up, strength=large, site=all)", "seconds": 19.82}
+{"text": "Pick the strongest policy on fill rate.", "raw": "best_policy(metric=fill_rate)", "seconds": 23.42}
+{"text": "Improve the delivery to our customers", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 14.76}
+{"text": "Execute a scenario using this policy", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 30.43}
+{"text": "What's the policy at present?", "raw": "recap()", "seconds": 18.56}
+{"text": "Which was ahead on recovery time, B2 or B5?", "raw": "compare(metric=recovery, a=B2, b=B5)", "seconds": 14.77}
+{"text": "Map the event onto our supply chain.", "raw": "show_view(view=map)", "seconds": 13.33}
+{"text": "Through which links did the shock spread?", "raw": "cause_path()", "seconds": 8.09}
+{"text": "What's driving this?", "raw": "why()", "seconds": 8.0}
+{"text": "Put Basque Country through an earthquake of severity 0.6", "raw": "run_scenario(event=earthquake, place=Basque Country, severity=0.6)", "seconds": 19.0}
+{"text": "Rerun it with more force", "raw": "what_if(param=severity, value=0.9)", "seconds": 14.43}
+{"text": "What's the confidence in this?", "raw": "sure()", "seconds": 7.91}
+{"text": "Say it so that anyone understands", "raw": "simplify()", "seconds": 8.15}
+{"text": "Rerun it with less force", "raw": "what_if(param=severity, value=0.3)", "seconds": 14.67}
+{"text": "Did I make things better or worse?", "raw": "weigh(a=MY, b=B6)", "seconds": 15.21}
+{"text": "In simple words, what is the recovery constraint?", "raw": "explain(topic=constraint)", "seconds": 13.25}
+{"text": "Okay, what's the following step?", "raw": "next_step()", "seconds": 7.79}
+{"text": "Fix the warning order size at 8", "raw": "set_size(setting=warning, value=8)", "seconds": 12.31}
+{"text": "What were the consequences?", "raw": "why()", "seconds": 8.03}
+{"text": "Our management wants it faster to recover whatever it costs", "raw": "optimise(metric=recovery, max_cost=none)", "seconds": 14.54}
+{"text": "Let us take 18%", "raw": "adjust(goal=less_stock, strength=18, site=Savannah supplier)", "seconds": 16.89}
+{"text": "Can we get by with less money?", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 14.38}
+{"text": "Can I see the fill rate for B6?", "raw": "value(metric=fill_rate, policy=B6)", "seconds": 14.42}
+{"text": "Pick the strongest policy on fill rate.", "raw": "best_policy(metric=fill_rate)", "seconds": 21.53}
+{"text": "What if Turkey is knocked out?", "raw": "run_scenario(event=any, place=Turkey, severity=0.6)", "seconds": 22.63}
+{"text": "Show me how to go on", "raw": "next_step()", "seconds": 7.93}
+{"text": "Imagine Savannah stops working", "raw": "run_scenario(event=any, place=Savannah, severity=0.6)", "seconds": 18.99}
+{"text": "Yes, I want that one", "raw": "apply()", "seconds": 10.82}
+{"text": "Let me see everything on the flat map", "raw": "show_view(view=map)", "seconds": 10.19}
+{"text": "a bolder version", "raw": "adjust(goal=weaker_warning, strength=medium, site=all)", "seconds": 19.58}
+{"text": "Good, leave it like that", "raw": "apply()", "seconds": 7.99}
+{"text": "Lift the inventory at Mersin supplier by 19%", "raw": "adjust(goal=more_stock, strength=19, site=Mersin supplier)", "seconds": 16.77}
+{"text": "How is our fill rate doing?", "raw": "value(metric=fill_rate, policy=current)", "seconds": 12.49}
+{"text": "something like that", "raw": "ack()", "seconds": 7.79}
+{"text": "What cost should I expect?", "raw": "value(metric=cost, policy=current)", "seconds": 12.34}
+{"text": "a bolder version", "raw": "adjust(goal=more_stock, strength=medium, site=all)", "seconds": 15.21}
+{"text": "Lift the inventory at Qingdao supplier by 16%", "raw": "adjust(goal=more_stock, strength=16, site=Qingdao supplier)", "seconds": 19.78}
+{"text": "Has my change been put in place?", "raw": "recap()", "seconds": 18.71}
+{"text": "See if you can get it better at serving customers on time for at most 2% more cost", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 14.66}
+{"text": "Yes, I want that one", "raw": "apply()", "seconds": 8.25}
+{"text": "Good, leave it like that", "raw": "ack()", "seconds": 7.83}
+{"text": "What if China is knocked out?", "raw": "run_scenario(event=any, place=China, severity=0.6)", "seconds": 16.69}
+{"text": "Set off some disruption for me", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 16.84}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 10.77}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 8.13}
+{"text": "Namaste", "raw": "greet()", "seconds": 13.44}
+{"text": "Skip this one", "raw": "reject()", "seconds": 8.11}
+{"text": "Go with an event of your choice", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 24.12}
+{"text": "Put Chattogram through a cyclone and set B2 against B5 for peak backlog", "raw": "run_scenario(event=cyclone, place=Chattogram, severity=0.6); compare(metric=peak_backlog, a=B2, b=B5)", "seconds": 30.29}
+{"text": "a gentler version", "raw": "adjust(goal=more_stock, strength=small, site=all)", "seconds": 14.88}
+{"text": "please do a test with the final policy", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 27.44}
+{"text": "Push the recovery orders up", "raw": "adjust(goal=stronger_catch_up, strength=medium, site=all)", "seconds": 16.56}
+{"text": "How is the recovery week found?", "raw": "explain(topic=recovery_time)", "seconds": 10.31}
+{"text": "Pick the strongest policy on cost.", "raw": "best_policy(metric=cost)", "seconds": 10.21}
+{"text": "Return to the standard B6", "raw": "reset(); recommend(priority=balanced)", "seconds": 16.98}
+{"text": "Go with an event of your choice", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 16.65}
+{"text": "Pick a policy for a company that cares about small shortages", "raw": "recommend(priority=res_loss)", "seconds": 10.35}
+{"text": "Push the recovery orders up, a lot", "raw": "adjust(goal=stronger_catch_up, strength=large, site=all)", "seconds": 16.9}
+{"text": "The shelves look thin at Manaus mill, order more, by a small amount", "raw": "adjust(goal=more_stock, strength=small, site=Manaus mill)", "seconds": 16.79}
+{"text": "Throw away what I changed", "raw": "reset()", "seconds": 8.17}
+{"text": "Skip this one", "raw": "reject()", "seconds": 8.25}
+{"text": "that is not what I had in mind", "raw": "clarify()", "seconds": 18.4}
+{"text": "What restriction does the training have?", "raw": "explain(topic=constraint)", "seconds": 10.15}
+{"text": "Try out the policy we settled on", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.57}
+{"text": "You're not getting it", "raw": "sorry()", "seconds": 7.95}
+{"text": "Is our final policy a match for this disruption?", "raw": "cope(policy=current)", "seconds": 10.26}
+{"text": "What is your reasoning?", "raw": "why()", "seconds": 8.14}
+{"text": "Early alerts deserve a smaller order slightly", "raw": "adjust(goal=weaker_warning, strength=small, site=all)", "seconds": 17.12}
+{"text": "Put it in place", "raw": "apply()", "seconds": 7.79}
+{"text": "What were the consequences?", "raw": "run_summary()", "seconds": 7.81}
+{"text": "Let us take 26%", "raw": "adjust(goal=less_stock, strength=26, site=Kitakyushu parts supplier)", "seconds": 18.9}
+{"text": "What would the peak backlog be with B5?", "raw": "value(metric=peak_backlog, policy=B5)", "seconds": 14.68}
+{"text": "Is B5 up to the job?", "raw": "cope(policy=B5)", "seconds": 10.09}
+{"text": "How about a gentle version?", "raw": "what_if(param=severity, value=0.3)", "seconds": 14.7}
+{"text": "Shave 24% off our stock", "raw": "adjust(goal=less_stock, strength=24, site=all)", "seconds": 16.53}
+{"text": "Are we going to be alright with it?", "raw": "apply(); cope(policy=current)", "seconds": 15.38}
+{"text": "Why are places and events connected?", "raw": "explain(topic=disruptions)", "seconds": 10.33}
+{"text": "something like that", "raw": "ack()", "seconds": 13.27}
+{"text": "Run a check of the chosen policy in a simulated crisis", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.28}
+{"text": "Would B6 serve us better than B5?", "raw": "weigh(a=B6, b=B5)", "seconds": 14.47}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 8.11}
+{"text": "How do you make sure the learned policy is safe to use?", "raw": "explain(topic=guard)", "seconds": 10.05}
+{"text": "That was no help at all", "raw": "sorry()", "seconds": 7.95}
+{"text": "cost as well?", "raw": "compare(metric=cost, a=B5, b=B2)", "seconds": 14.59}
+{"text": "What triggers a catch-up order?", "raw": "explain(topic=warnings)", "seconds": 10.18}
+{"text": "Namaste", "raw": "greet()", "seconds": 19.0}
+{"text": "Would B2 serve us better than B5?", "raw": "weigh(a=B2, b=B5)", "seconds": 14.71}
+{"text": "How do you explain that?", "raw": "why()", "seconds": 8.17}
+{"text": "Show me how to go on", "raw": "next_step()", "seconds": 13.28}
+{"text": "Put Bilbao through an earthquake and set B5 against my policy for resilience loss", "raw": "run_scenario(event=earthquake, place=Bilbao, severity=0.6); compare(metric=res_loss, a=B5, b=MY)", "seconds": 30.15}
+{"text": "I'd like to know the resilience loss", "raw": "explain(topic=resilience_loss)", "seconds": 15.45}
+{"text": "Say it so that anyone understands", "raw": "simplify()", "seconds": 8.28}
+{"text": "Do you stand by that?", "raw": "sure()", "seconds": 8.01}
+{"text": "Imagine a 22-week disruption. What then?", "raw": "what_if(param=duration, value=22)", "seconds": 22.41}
+{"text": "Lift the inventory by 31%", "raw": "adjust(goal=more_stock, strength=31, site=all)", "seconds": 19.56}
+{"text": "Let me see how our policy does in a test", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 18.8}
+{"text": "The extra orders after a shortage flood our sites by a small amount", "raw": "adjust(goal=weaker_catch_up, strength=small, site=all)", "seconds": 16.83}
+{"text": "Honestly the stock level looks exaggerated at Lagos plant, a lot", "raw": "adjust(goal=less_stock, strength=large, site=Lagos plant)", "seconds": 16.79}
+{"text": "Honestly the stock level looks exaggerated at Da Nang stores, by a small amount", "raw": "adjust(goal=less_stock, strength=small, site=Da Nang stores)", "seconds": 20.08}
+{"text": "Switch the warning orders to 0", "raw": "set_size(setting=warning, value=0)", "seconds": 12.29}
+{"text": "What's the confidence in this?", "raw": "sure()", "seconds": 7.94}
+{"text": "How does this chat work?", "raw": "explain(topic=triadgpt)", "seconds": 12.25}
+{"text": "What's the confidence in this?", "raw": "sure()", "seconds": 8.12}
+{"text": "Put it in place", "raw": "apply()", "seconds": 7.94}
+{"text": "Is it a safe conclusion?", "raw": "sure()", "seconds": 7.89}
+{"text": "Run a check of the chosen policy in a simulated crisis", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.25}
+{"text": "I'd like to see a sample scenario", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 26.4}
+{"text": "Early alerts deserve a smaller order slightly", "raw": "adjust(goal=weaker_warning, strength=small, site=all)", "seconds": 22.61}
+{"text": "Right, do that", "raw": "apply()", "seconds": 8.04}
+{"text": "How can I carry on?", "raw": "next_step()", "seconds": 14.95}
+{"text": "How does B5 decide its orders?", "raw": "explain(topic=b5)", "seconds": 20.71}
+{"text": "How large is the saving from the learned policy?", "raw": "value(metric=cost, policy=B6)", "seconds": 19.63}
+{"text": "See whether the policy withstands a port congestion", "raw": "run_scenario(event=port_congestion, place=any, severity=0.6); cope(policy=current)", "seconds": 24.01}
+{"text": "Play a further scenario", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 21.26}
+{"text": "Give me fill rate for both B6 and B2.", "raw": "value(metric=fill_rate, policy=B6); value(metric=fill_rate, policy=B2)", "seconds": 20.91}
+{"text": "Would B6 serve us better than B5?", "raw": "weigh(a=B6, b=B5)", "seconds": 14.68}
+{"text": "Trim Savannah retail and build up Tampere assembly plant", "raw": "adjust(goal=less_stock, strength=medium, site=Savannah retail); adjust(goal=more_stock, strength=medium, site=Tampere assembly plant)", "seconds": 27.58}
+{"text": "Most alerts turn out to be nothing, stay calmer by a small amount", "raw": "adjust(goal=weaker_warning, strength=small, site=all)", "seconds": 16.55}
+{"text": "Trim Coimbatore supplier and build up Da Nang stores", "raw": "adjust(goal=less_stock, strength=medium, site=Coimbatore supplier); adjust(goal=more_stock, strength=medium, site=Da Nang stores)", "seconds": 25.83}
+{"text": "Rerun it with less force", "raw": "what_if(param=severity, value=0.3)", "seconds": 14.73}
+{"text": "How does B5 decide its orders?", "raw": "explain(topic=b5)", "seconds": 20.39}
+{"text": "Create some trouble at Coahuila", "raw": "run_scenario(event=any, place=Coahuila, severity=0.6)", "seconds": 24.79}
+{"text": "The shelves look thin, order more", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 16.8}
+{"text": "Lift the inventory by 20%", "raw": "adjust(goal=more_stock, strength=20, site=all)", "seconds": 27.6}
+{"text": "Push the recovery orders up", "raw": "adjust(goal=stronger_catch_up, strength=medium, site=all)", "seconds": 16.77}
+{"text": "Jump to the outcomes page", "raw": "open_page(page=outcome)", "seconds": 13.33}
+{"text": "What triggers a catch-up order?", "raw": "explain(topic=warnings)", "seconds": 10.31}
+{"text": "Would B2 serve us better than B6?", "raw": "weigh(a=B2, b=B6)", "seconds": 14.56}
+{"text": "What would the recovery time be with B5?", "raw": "value(metric=recovery, policy=B5)", "seconds": 12.58}
+{"text": "Has my change been put in place?", "raw": "recap()", "seconds": 17.25}
+{"text": "Wonderful, thank you so much for the help", "raw": "end_chat()", "seconds": 10.76}
+{"text": "How do you make sure the learned policy is safe to use?", "raw": "explain(topic=guard)", "seconds": 10.16}
+{"text": "Alright, thank you", "raw": "end_chat()", "seconds": 8.11}
+{"text": "What's driving this?", "raw": "why()", "seconds": 7.91}
+{"text": "Early alerts deserve a larger order, a little", "raw": "adjust(goal=stronger_warning, strength=small, site=all)", "seconds": 26.58}
+{"text": "Does the policy stay strong under this pressure?", "raw": "cope(policy=current)", "seconds": 18.0}
+{"text": "We should stock up as soon as a warning is out", "raw": "adjust(goal=stronger_warning, strength=medium, site=all)", "seconds": 16.85}
+{"text": "Would B5 serve us better than B6?", "raw": "weigh(a=B5, b=B6)", "seconds": 14.38}
+{"text": "We heard of an earthquake at Amazonas. Run it", "raw": "run_scenario(event=earthquake, place=Amazonas, severity=0.6)", "seconds": 18.73}
+{"text": "I'm not following", "raw": "simplify()", "seconds": 7.99}
+{"text": "What do you think I should do from here?", "raw": "next_step()", "seconds": 8.25}
+{"text": "Which location should worry me?", "raw": "worst_site()", "seconds": 7.81}
+{"text": "Once customers are waiting, order a lot extra by a small amount", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 25.56}
+{"text": "What does the share served on time mean?", "raw": "explain(topic=fill_rate)", "seconds": 15.02}
+{"text": "Honestly the stock level looks exaggerated at Lagos supplier a little", "raw": "adjust(goal=less_stock, strength=small, site=Lagos supplier)", "seconds": 16.84}
+{"text": "Add reserve stock", "raw": "optimise(metric=res_loss, max_cost=2)", "seconds": 14.34}
+{"text": "Give me fill rate for both B6 and B5.", "raw": "value(metric=fill_rate, policy=B6); value(metric=fill_rate, policy=B5)", "seconds": 20.97}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 8.14}
+{"text": "thanks, bye bye", "raw": "end_chat()", "seconds": 7.97}
+{"text": "Good, leave it like that", "raw": "apply()", "seconds": 7.89}
+{"text": "Is our final policy a match for this disruption?", "raw": "cope(policy=current)", "seconds": 10.17}
+{"text": "Give us 25% extra stock", "raw": "adjust(goal=more_stock, strength=25, site=all)", "seconds": 19.65}
+{"text": "Okay, what's the following step?", "raw": "next_step()", "seconds": 16.31}
+{"text": "Can you demonstrate a disruption?", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 16.79}
+{"text": "a bolder version", "raw": "adjust(goal=less_stock, strength=large, site=all)", "seconds": 14.84}
+{"text": "No, that is too risky for us", "raw": "reject()", "seconds": 8.18}
+{"text": "Wonderful, thank you so much for the help", "raw": "end_chat()", "seconds": 8.02}
+{"text": "Set off some disruption for me", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 16.54}
+{"text": "Is what I built an improvement?", "raw": "weigh(a=MY, b=B6)", "seconds": 12.48}
+{"text": "Imagine a 7-week disruption. What then?", "raw": "what_if(param=duration, value=7)", "seconds": 12.12}
+{"text": "How bad would a flood be?", "raw": "run_scenario(event=flood, place=any, severity=0.6)", "seconds": 17.01}
+{"text": "Put it in place", "raw": "apply()", "seconds": 8.1}
+{"text": "Would B2 serve us better than B6?", "raw": "weigh(a=B2, b=B6)", "seconds": 23.39}
+{"text": "Jump to the signal page", "raw": "open_page(page=signal)", "seconds": 9.89}
+{"text": "Turn on the flat map", "raw": "show_view(view=map)", "seconds": 10.2}
+{"text": "Put Liguria through a cyclone and set B5 against B2 for cost", "raw": "run_scenario(event=cyclone, place=Liguria, severity=0.6); compare(metric=cost, a=B5, b=B2)", "seconds": 25.55}
+{"text": "Why does it turn out like that?", "raw": "why()", "seconds": 7.94}
+{"text": "thanks, bye bye", "raw": "end_chat()", "seconds": 7.81}
+{"text": "We should be up and running sooner", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 20.3}
+{"text": "Improve the delivery to our customers", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 23.69}
+{"text": "Which location should worry me?", "raw": "worst_site()", "seconds": 17.91}
+{"text": "What cost should I expect?", "raw": "value(metric=cost, policy=current)", "seconds": 20.88}
+{"text": "Zoom in on Qingdao stores", "raw": "highlight(node=Qingdao stores)", "seconds": 20.72}
+{"text": "Do you stand by that?", "raw": "sure()", "seconds": 13.54}
+{"text": "Stage an attack", "raw": "run_scenario(event=attack, place=any, severity=0.6)", "seconds": 16.75}
+{"text": "Create some trouble at Genoa", "raw": "run_scenario(event=any, place=Genoa, severity=0.6)", "seconds": 19.49}
+{"text": "Switch the catch up orders to 6", "raw": "set_size(setting=catch_up, value=6)", "seconds": 22.32}
+{"text": "Send an email to our supplier", "raw": "none()", "seconds": 8.16}
+{"text": "Who is the president?", "raw": "none()", "seconds": 8.01}
+{"text": "What is there to do now?", "raw": "next_step()", "seconds": 8.03}
+{"text": "Give me recovery time for both B6 and B5.", "raw": "value(metric=recovery, policy=B6); value(metric=recovery, policy=B5)", "seconds": 18.99}
+{"text": "Put Liguria through a flood and set B2 against B6 for cost", "raw": "run_scenario(event=flood, place=Liguria, severity=0.6); compare(metric=cost, a=B2, b=B6)", "seconds": 25.54}
+{"text": "a gentler version", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 16.88}
+{"text": "Saltillo resin works as well?", "raw": "lookup_node(node=Saltillo resin works, policy=B6)", "seconds": 14.4}
+{"text": "Absolutely, go for it", "raw": "apply()", "seconds": 7.84}
+{"text": "Through which links did the shock spread?", "raw": "cause_path()", "seconds": 7.77}
+{"text": "What is your reasoning?", "raw": "why()", "seconds": 7.86}
+{"text": "Is B5 up to the job?", "raw": "cope(policy=B5)", "seconds": 10.51}
+{"text": "Through which links did the shock spread?", "raw": "cause_path()", "seconds": 8.44}
+{"text": "Thanks. add reserve stock", "raw": "optimise(metric=res_loss, max_cost=2)", "seconds": 23.58}
+{"text": "a gentler version", "raw": "adjust(goal=less_stock, strength=small, site=Genoa outlets)", "seconds": 17.0}
+{"text": "Shorten the time until we are normal again", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 14.33}
+{"text": "Is it positive or negative for us?", "raw": "why()", "seconds": 10.85}
+{"text": "um", "raw": "clarify()", "seconds": 11.23}
+{"text": "What triggers the alarm in general?", "raw": "explain(topic=alarm)", "seconds": 10.1}
+{"text": "Say it so that anyone understands", "raw": "simplify()", "seconds": 8.1}
+{"text": "Relocate stock from Saltillo resin works to Genoa outlets", "raw": "adjust(goal=less_stock, strength=medium, site=Saltillo resin works); adjust(goal=more_stock, strength=medium, site=Genoa outlets)", "seconds": 35.29}
+{"text": "Shave 22% off our stock at Genoa outlets", "raw": "adjust(goal=less_stock, strength=22, site=Genoa outlets)", "seconds": 23.04}
+{"text": "What's the confidence in this?", "raw": "sure()", "seconds": 7.8}
+{"text": "Early alerts deserve a smaller order, strongly", "raw": "adjust(goal=weaker_warning, strength=large, site=all)", "seconds": 27.32}
+{"text": "Fix the warning order size at 18", "raw": "set_size(setting=warning, value=18)", "seconds": 14.8}
+{"text": "Pick out Genoa outlets", "raw": "highlight(node=Genoa outlets)", "seconds": 12.51}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 15.1}
+{"text": "How do you explain that?", "raw": "why()", "seconds": 8.53}
+{"text": "What is there to do now?", "raw": "next_step()", "seconds": 15.46}
+{"text": "resilience loss as well?", "raw": "compare(metric=res_loss, a=B2, b=B6)", "seconds": 16.82}
+{"text": "Give me recovery time for both B6 and B5.", "raw": "value(metric=recovery, policy=B6); value(metric=recovery, policy=B5)", "seconds": 19.05}
+{"text": "Apply that idea to Bilbao stores only", "raw": "adjust(goal=more_stock, strength=medium, site=Bilbao stores)", "seconds": 16.71}
+{"text": "Throw a disruption at this policy", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 26.25}
+{"text": "My colleague trusts B6 more than B2. Is he right?", "raw": "weigh(a=B6, b=B2)", "seconds": 14.72}
+{"text": "Pick a policy for a company that cares about cost", "raw": "recommend(priority=cost)", "seconds": 13.2}
+{"text": "What is your reasoning?", "raw": "why()", "seconds": 8.18}
+{"text": "Lift the inventory by 38%", "raw": "adjust(goal=more_stock, strength=38, site=all)", "seconds": 27.39}
+{"text": "Pick a policy for a company that cares about a balance of cost and recovery", "raw": "recommend(priority=balanced)", "seconds": 13.29}
+{"text": "Execute a scenario using this policy", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.02}
+{"text": "Did I make things better or worse?", "raw": "weigh(a=MY, b=B6)", "seconds": 12.29}
+{"text": "Let us take 16%", "raw": "adjust(goal=less_stock, strength=16, site=all)", "seconds": 16.99}
+{"text": "Run a check of the chosen policy in a simulated crisis", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 28.2}
+{"text": "Trim Tampere plant and build up Batam resin works", "raw": "adjust(goal=less_stock, strength=medium, site=Tampere plant); adjust(goal=more_stock, strength=medium, site=Batam resin works)", "seconds": 30.64}
+{"text": "See if you can get it faster to recover, costs may rise 10% at most", "raw": "optimise(metric=recovery, max_cost=10)", "seconds": 14.49}
+{"text": "Not enough, go beyond that", "raw": "adjust(goal=stronger_warning, strength=large, site=all)", "seconds": 17.06}
+{"text": "that is not what I had in mind", "raw": "clarify()", "seconds": 18.6}
+{"text": "See if you can get it better at serving customers on time, costs may rise 2% at most", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 15.08}
+{"text": "We should be up and running sooner", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 14.79}
+{"text": "How does the learning agent change the orders?", "raw": "explain(topic=drl)", "seconds": 10.21}
+{"text": "How does B5 decide its orders?", "raw": "explain(topic=b5)", "seconds": 13.81}
+{"text": "Is our policy strong enough for a cyclone?", "raw": "run_scenario(event=cyclone, place=any, severity=0.6); cope(policy=current)", "seconds": 21.24}
+{"text": "Put Batam through a cyclone and set B2 against B6 for cost", "raw": "run_scenario(event=cyclone, place=Batam, severity=0.6); compare(metric=cost, a=B2, b=B6)", "seconds": 25.57}
+{"text": "I'd like to see a sample scenario", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 19.58}
+{"text": "Which was ahead on cost, B2 or B6?", "raw": "compare(metric=cost, a=B2, b=B6)", "seconds": 14.63}
+{"text": "In simple words, what is fill rate?", "raw": "explain(topic=fill_rate)", "seconds": 21.44}
+{"text": "Can you demonstrate a disruption?", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 16.95}
+{"text": "What is there to do now?", "raw": "next_step()", "seconds": 8.12}
+{"text": "How can I shape the policy myself?", "raw": "explain(topic=my_policy)", "seconds": 10.09}
+{"text": "Imagine Nigeria stops working", "raw": "run_scenario(event=any, place=Nigeria, severity=0.6)", "seconds": 16.86}
+{"text": "What is there to do now?", "raw": "next_step()", "seconds": 16.74}
+{"text": "a bolder version", "raw": "adjust(goal=stronger_catch_up, strength=medium, site=all)", "seconds": 20.0}
+{"text": "Imagine a 8-week disruption. What then?", "raw": "what_if(param=duration, value=8)", "seconds": 15.37}
+{"text": "Push the recovery orders up slightly", "raw": "adjust(goal=stronger_catch_up, strength=small, site=all)", "seconds": 21.99}
+{"text": "How does B2 stand up to a disruption?", "raw": "cope(policy=B2)", "seconds": 13.33}
+{"text": "Can I see the recovery time for B5?", "raw": "value(metric=recovery, policy=B5)", "seconds": 12.71}
+{"text": "Can we get by with less money?", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 14.46}
+{"text": "Is it positive or negative for us?", "raw": "why()", "seconds": 15.81}
+{"text": "Pull the recovery orders down a lot", "raw": "adjust(goal=weaker_catch_up, strength=large, site=all)", "seconds": 29.56}
+{"text": "See if you can get it better at serving customers on time for at most 2% more cost", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 15.4}
+{"text": "List the changes I made", "raw": "recap()", "seconds": 8.02}
+{"text": "Good, leave it like that", "raw": "ack()", "seconds": 8.45}
+{"text": "Our management wants it less exposed to shortages, costs may rise 1% at most", "raw": "optimise(metric=res_loss, max_cost=1)", "seconds": 15.5}
+{"text": "How about a more brutal version?", "raw": "adjust(goal=weaker_catch_up, strength=large, site=all)", "seconds": 17.15}
+{"text": "What's driving this?", "raw": "why()", "seconds": 11.01}
+{"text": "Imagine Da Nang stops working", "raw": "run_scenario(event=any, place=Da Nang, severity=0.6)", "seconds": 20.46}
+{"text": "Would B5 serve us better than B6?", "raw": "weigh(a=B5, b=B6)", "seconds": 15.3}
+{"text": "Would the current policy get us out of this trouble?", "raw": "cope(policy=current)", "seconds": 10.35}
+{"text": "Outline the results for each policy", "raw": "run_summary()", "seconds": 15.92}
+{"text": "Fix the catch up order size at 15", "raw": "set_size(setting=catch_up, value=15)", "seconds": 23.24}
+{"text": "Run leaner by a large amount", "raw": "adjust(goal=less_stock, strength=large, site=all)", "seconds": 25.77}
+{"text": "Can we get by with less money?", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 15.79}
+{"text": "Did I make things better or worse?", "raw": "weigh(a=MY, b=B6)", "seconds": 16.45}
+{"text": "What were the consequences?", "raw": "run_summary()", "seconds": 8.58}
+{"text": "What if Kitakyushu is knocked out?", "raw": "run_scenario(event=any, place=Kitakyushu, severity=0.6)", "seconds": 21.12}
+{"text": "Describe how the alarm was raised.", "raw": "explain_alarm()", "seconds": 8.52}
+{"text": "How about a more brutal version?", "raw": "what_if(param=severity, value=0.9)", "seconds": 14.76}
+{"text": "Can we get past this with the chosen policy?", "raw": "cope(policy=current)", "seconds": 10.52}
+{"text": "How would 6 weeks of disruption play out?", "raw": "what_if(param=duration, value=6)", "seconds": 16.33}
+{"text": "Run leaner, a lot", "raw": "adjust(goal=less_stock, strength=large, site=all)", "seconds": 17.19}
+{"text": "How is our recovery time doing?", "raw": "value(metric=recovery, policy=current)", "seconds": 15.26}
+{"text": "Pick a policy for a company that cares about cost", "raw": "recommend(priority=cost)", "seconds": 24.38}
+{"text": "We want to put a balance of cost and recovery first. Your recommendation?", "raw": "recommend(priority=balanced)", "seconds": 23.37}
+{"text": "Once customers are waiting, order a lot extra, by a large amount", "raw": "set_size(setting=catch_up, value=large)", "seconds": 17.81}
+{"text": "What is there to do now?", "raw": "next_step()", "seconds": 8.55}
+{"text": "Let me see everything on the flow floor", "raw": "show_view(view=flow)", "seconds": 21.45}
+{"text": "What did the simulation show?", "raw": "run_summary()", "seconds": 7.87}
+{"text": "What were the consequences?", "raw": "run_summary()", "seconds": 8.18}
+{"text": "Turn on the globe", "raw": "show_view(view=globe)", "seconds": 10.21}
+{"text": "The extra orders after a shortage flood our sites", "raw": "adjust(goal=weaker_catch_up, strength=medium, site=all)", "seconds": 16.98}
+{"text": "How bad would an attack be?", "raw": "run_scenario(event=attack, place=any, severity=0.6)", "seconds": 17.36}
+{"text": "How is our fill rate doing?", "raw": "value(metric=fill_rate, policy=current)", "seconds": 15.43}
+{"text": "Skip this one", "raw": "reject()", "seconds": 8.21}
+{"text": "Wonderful, thank you so much for the help", "raw": "end_chat()", "seconds": 16.91}
+{"text": "Let us take 38%", "raw": "adjust(goal=more_stock, strength=38, site=all)", "seconds": 17.14}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 7.77}
+{"text": "Let a conflict happen", "raw": "run_scenario(event=conflict, place=any, severity=0.6)", "seconds": 21.16}
+{"text": "Would my policy serve us better than B5?", "raw": "weigh(a=MY, b=B5)", "seconds": 21.95}
+{"text": "Return to the standard B6", "raw": "reset()", "seconds": 11.47}
+{"text": "Pull the recovery orders down, strongly", "raw": "adjust(goal=weaker_catch_up, strength=large, site=all)", "seconds": 17.0}
+{"text": "something like that", "raw": "clarify()", "seconds": 11.75}
+{"text": "Put France through a cyclone and set B5 against my policy for cost", "raw": "run_scenario(event=cyclone, place=France, severity=0.6); compare(metric=cost, a=B5, b=MY)", "seconds": 28.54}
+{"text": "Not that far", "raw": "adjust(goal=less_stock, strength=small, site=all)", "seconds": 15.22}
+{"text": "Would B2 serve us better than B5?", "raw": "weigh(a=B2, b=B5)", "seconds": 23.62}
+{"text": "Can one learned policy serve many companies?", "raw": "explain(topic=universal)", "seconds": 10.19}
+{"text": "Report on Bremen supplier when we run my policy.", "raw": "lookup_node(node=Bremen supplier, policy=MY)", "seconds": 14.8}
+{"text": "Send an email to our supplier", "raw": "none()", "seconds": 7.96}
+{"text": "You're not getting it", "raw": "sorry()", "seconds": 17.95}
+{"text": "Bremen supplier as well?", "raw": "lookup_node(node=Bremen supplier, policy=B5)", "seconds": 14.51}
+{"text": "fill rate as well?", "raw": "compare(metric=fill_rate, a=B2, b=B6)", "seconds": 18.38}
+{"text": "Bring me up to date", "raw": "run_summary()", "seconds": 13.83}
+{"text": "Imagine a 12-week disruption. What then?", "raw": "what_if(param=duration, value=12)", "seconds": 15.12}
+{"text": "How is the recovery week found?", "raw": "explain(topic=recovery_time)", "seconds": 10.81}
+{"text": "What triggers a catch-up order?", "raw": "explain(topic=warnings)", "seconds": 18.7}
+{"text": "Help me understand the override gate", "raw": "explain(topic=override)", "seconds": 20.76}
+{"text": "Put Qingdao through a flood of severity 0.2", "raw": "run_scenario(event=flood, place=Qingdao, severity=0.2)", "seconds": 23.58}
+{"text": "We heard of a flood at Germany. Run it", "raw": "run_scenario(event=flood, place=Germany, severity=0.6)", "seconds": 16.81}
+{"text": "Go with an event of your choice", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 25.11}
+{"text": "Throw away what I changed", "raw": "reset()", "seconds": 8.08}
+{"text": "Pick a policy for a company that cares about small shortages", "raw": "recommend(priority=res_loss)", "seconds": 16.39}
+{"text": "Pick a policy for a company that cares about fill rate", "raw": "recommend(priority=fill_rate)", "seconds": 10.2}
+{"text": "What do you think I should do from here?", "raw": "next_step()", "seconds": 19.79}
+{"text": "Let me look at the decisions page", "raw": "open_page(page=decide)", "seconds": 12.6}
+{"text": "Improve the delivery to our customers", "raw": "optimise(metric=fill_rate, max_cost=2)", "seconds": 15.43}
+{"text": "Are we going to be alright with it?", "raw": "cope(policy=current)", "seconds": 10.7}
+{"text": "Put Chittagong through a cyclone and set B2 against B5 for fill rate", "raw": "run_scenario(event=cyclone, place=Chittagong, severity=0.6); compare(metric=fill_rate, a=B2, b=B5)", "seconds": 31.05}
+{"text": "Yes, I want that one", "raw": "apply()", "seconds": 8.02}
+{"text": "What counts towards resilience loss?", "raw": "explain(topic=resilience_loss)", "seconds": 12.71}
+{"text": "How soon does the chain return to normal?", "raw": "value(metric=recovery, policy=current)", "seconds": 17.65}
+{"text": "Go with an event of your choice", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 33.09}
+{"text": "Skip this one", "raw": "reject()", "seconds": 9.66}
+{"text": "Our management wants it faster to recover for at most 1% more cost", "raw": "optimise(metric=recovery, max_cost=1)", "seconds": 26.76}
+{"text": "Tell me how B6 decides to order more.", "raw": "explain(topic=warnings)", "seconds": 10.19}
+{"text": "Did I make things better or worse?", "raw": "weigh(a=MY, b=B6)", "seconds": 15.35}
+{"text": "We want to put fill rate first. Your recommendation?", "raw": "recommend(priority=fill_rate)", "seconds": 20.05}
+{"text": "Imagine a 12-week disruption. What then?", "raw": "what_if(param=duration, value=12)", "seconds": 14.53}
+{"text": "We want to put small shortages first. Your recommendation?", "raw": "recommend(priority=res_loss)", "seconds": 10.22}
+{"text": "Who is the president?", "raw": "none()", "seconds": 7.98}
+{"text": "Absolutely, go for it", "raw": "apply()", "seconds": 8.0}
+{"text": "Okay, what's the following step?", "raw": "next_step()", "seconds": 7.97}
+{"text": "What real data stands behind this?", "raw": "explain(topic=data)", "seconds": 16.09}
+{"text": "Can we get past this with the chosen policy?", "raw": "cope(policy=current)", "seconds": 10.11}
+{"text": "Okay, what's the following step?", "raw": "next_step()", "seconds": 8.07}
+{"text": "Where is the backlog largest?", "raw": "worst_site()", "seconds": 8.05}
+{"text": "Does the policy stay strong under this pressure?", "raw": "cope(policy=current)", "seconds": 10.59}
+{"text": "Can you word that more easily?", "raw": "simplify()", "seconds": 11.17}
+{"text": "I'd like to see a sample scenario", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 17.84}
+{"text": "Throw away what I changed", "raw": "reject()", "seconds": 11.14}
+{"text": "Is it a safe conclusion?", "raw": "sure()", "seconds": 8.46}
+{"text": "Zoom in on Lagos warehouse", "raw": "highlight(node=Lagos warehouse)", "seconds": 22.25}
+{"text": "Summarise Tampere hub for policy my policy.", "raw": "lookup_node(node=Tampere hub, policy=MY)", "seconds": 15.85}
+{"text": "Not that far", "raw": "adjust(goal=less_stock, strength=medium, site=all)", "seconds": 15.55}
+{"text": "In simple words, what is the disruption types?", "raw": "explain(topic=disruptions); simplify()", "seconds": 13.23}
+{"text": "Shorten the time until we are normal again", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 14.91}
+{"text": "Good, leave it like that", "raw": "ack()", "seconds": 8.13}
+{"text": "Pull the recovery orders down a lot", "raw": "adjust(goal=weaker_catch_up, strength=large, site=all)", "seconds": 17.0}
+{"text": "What's driving this?", "raw": "why()", "seconds": 7.9}
+{"text": "We should be up and running sooner", "raw": "optimise(metric=recovery, max_cost=2)", "seconds": 14.75}
+{"text": "What's the confidence in this?", "raw": "sure()", "seconds": 8.71}
+{"text": "Summarise Saltillo warehouse for policy B2.", "raw": "lookup_node(node=Saltillo warehouse, policy=B2)", "seconds": 14.72}
+{"text": "Pick the strongest policy on resilience loss.", "raw": "best_policy(metric=res_loss)", "seconds": 12.69}
+{"text": "Would B5 serve us better than B2?", "raw": "weigh(a=B5, b=B2)", "seconds": 14.85}
+{"text": "Report on Bilbao stores when we run B5.", "raw": "lookup_node(node=Bilbao stores, policy=B5)", "seconds": 21.14}
+{"text": "Shave 30% off our stock", "raw": "adjust(goal=less_stock, strength=30, site=all)", "seconds": 30.07}
+{"text": "Describe the test chains", "raw": "explain(topic=networks)", "seconds": 10.53}
+{"text": "Thank you, but the shelves look thin at Batam plant, order more, a lot", "raw": "adjust(goal=more_stock, strength=large, site=Batam plant)", "seconds": 18.11}
+{"text": "Early alerts deserve a larger order", "raw": "adjust(goal=stronger_warning, strength=medium, site=all)", "seconds": 18.09}
+{"text": "fill rate as well?", "raw": "compare(metric=fill_rate, a=B5, b=B2)", "seconds": 17.39}
+{"text": "Put Batam through a demand surge and set B2 against B5 for recovery time", "raw": "run_scenario(event=demand_surge, place=Batam, severity=0.6); compare(metric=recovery, a=B2, b=B5)", "seconds": 28.71}
+{"text": "Execute a scenario using this policy", "raw": "run_scenario(event=any, place=any, severity=0.6); cope(policy=current)", "seconds": 19.95}
+{"text": "Add reserve stock", "raw": "optimise(metric=res_loss, max_cost=2)", "seconds": 17.86}
+{"text": "Would B2 serve us better than B5?", "raw": "weigh(a=B2, b=B5)", "seconds": 24.08}
+{"text": "Skip this one", "raw": "reject()", "seconds": 11.42}
+{"text": "Rerun it with less force", "raw": "what_if(param=severity, value=0.3)", "seconds": 21.21}
+{"text": "Set off some disruption for me", "raw": "run_scenario(event=any, place=any, severity=0.6)", "seconds": 17.02}
+{"text": "Pick the strongest policy on resilience loss.", "raw": "best_policy(metric=res_loss)", "seconds": 15.14}
+{"text": "Skip this one", "raw": "reject()", "seconds": 8.61}
+{"text": "Our expenses should shrink", "raw": "optimise(metric=cost, max_cost=2)", "seconds": 22.01}
+{"text": "Create some trouble at India", "raw": "run_scenario(event=any, place=India, severity=0.6)", "seconds": 25.07}
+{"text": "Most alerts turn out to be nothing, stay calmer, slightly", "raw": "adjust(goal=weaker_warning, strength=small, site=all)", "seconds": 24.72}
+{"text": "a bolder version", "raw": "adjust(goal=less_stock, strength=large, site=all)", "seconds": 17.36}
+{"text": "Can I see the cost for B6?", "raw": "value(metric=cost, policy=B6)", "seconds": 15.25}
+{"text": "What did the simulation show?", "raw": "run_summary()", "seconds": 14.96}
+{"text": "Is it positive or negative for us?", "raw": "why()", "seconds": 10.77}
+{"text": "Put Saltillo through an earthquake and set B6 against B5 for fill rate", "raw": "run_scenario(event=earthquake, place=Saltillo, severity=0.6); compare(metric=fill_rate, a=B6, b=B5)", "seconds": 28.17}
+{"text": "Could the result be a coincidence?", "raw": "sure()", "seconds": 8.11}
