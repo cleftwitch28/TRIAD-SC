@@ -1,0 +1,288 @@
+{
+ "model": "rules",
+ "split": "test",
+ "n": 700,
+ "plan_match": 0.7486,
+ "end_ok": 0.99,
+ "numbers_ok": 1.0,
+ "reply_ok": 1.0,
+ "correct": 0.7486,
+ "by_intent": {
+  "ack": {
+   "n": 7,
+   "plan_match": 0.1429,
+   "reply_ok": 1.0
+  },
+  "apply": {
+   "n": 13,
+   "plan_match": 0.5385,
+   "reply_ok": 1.0
+  },
+  "ask": {
+   "n": 54,
+   "plan_match": 0.6667,
+   "reply_ok": 1.0
+  },
+  "bigger": {
+   "n": 11,
+   "plan_match": 0.0909,
+   "reply_ok": 1.0
+  },
+  "clarify": {
+   "n": 8,
+   "plan_match": 0.75,
+   "reply_ok": 1.0
+  },
+  "cope": {
+   "n": 25,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "cope_p": {
+   "n": 8,
+   "plan_match": 0.5,
+   "reply_ok": 1.0
+  },
+  "end": {
+   "n": 12,
+   "plan_match": 0.4167,
+   "reply_ok": 1.0
+  },
+  "follow": {
+   "n": 11,
+   "plan_match": 0.3636,
+   "reply_ok": 1.0
+  },
+  "greet": {
+   "n": 5,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "harder": {
+   "n": 8,
+   "plan_match": 0.625,
+   "reply_ok": 1.0
+  },
+  "help": {
+   "n": 4,
+   "plan_match": 0.0,
+   "reply_ok": 1.0
+  },
+  "high": {
+   "n": 5,
+   "plan_match": 0.6,
+   "reply_ok": 1.0
+  },
+  "kb": {
+   "n": 28,
+   "plan_match": 0.4643,
+   "reply_ok": 1.0
+  },
+  "milder": {
+   "n": 7,
+   "plan_match": 0.8571,
+   "reply_ok": 1.0
+  },
+  "mine_b6": {
+   "n": 9,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "need_cost": {
+   "n": 8,
+   "plan_match": 0.875,
+   "reply_ok": 1.0
+  },
+  "need_fill": {
+   "n": 6,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "need_recovery": {
+   "n": 7,
+   "plan_match": 0.0,
+   "reply_ok": 1.0
+  },
+  "next_step": {
+   "n": 21,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "no_offer": {
+   "n": 3,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "none": {
+   "n": 12,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "num_down": {
+   "n": 6,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "num_follow": {
+   "n": 7,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "num_up": {
+   "n": 9,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "opinion": {
+   "n": 62,
+   "plan_match": 0.6935,
+   "reply_ok": 1.0
+  },
+  "opt": {
+   "n": 17,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "page": {
+   "n": 6,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "recap": {
+   "n": 15,
+   "plan_match": 0.1333,
+   "reply_ok": 1.0
+  },
+  "recommend": {
+   "n": 13,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "reject": {
+   "n": 13,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "reset": {
+   "n": 5,
+   "plan_match": 0.4,
+   "reply_ok": 1.0
+  },
+  "run": {
+   "n": 9,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "run_ev": {
+   "n": 10,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "run_pl": {
+   "n": 13,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "run_summary": {
+   "n": 12,
+   "plan_match": 0.1667,
+   "reply_ok": 1.0
+  },
+  "runany": {
+   "n": 20,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "runcmp": {
+   "n": 12,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "runcope": {
+   "n": 24,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "runcope_ev": {
+   "n": 4,
+   "plan_match": 0.75,
+   "reply_ok": 1.0
+  },
+  "set_c": {
+   "n": 4,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "set_w": {
+   "n": 5,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "simplify": {
+   "n": 18,
+   "plan_match": 0.3333,
+   "reply_ok": 1.0
+  },
+  "site_follow": {
+   "n": 5,
+   "plan_match": 0.8,
+   "reply_ok": 1.0
+  },
+  "smaller": {
+   "n": 9,
+   "plan_match": 0.5556,
+   "reply_ok": 1.0
+  },
+  "sorry": {
+   "n": 3,
+   "plan_match": 0.6667,
+   "reply_ok": 1.0
+  },
+  "sure": {
+   "n": 27,
+   "plan_match": 0.5185,
+   "reply_ok": 1.0
+  },
+  "two": {
+   "n": 6,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "value": {
+   "n": 11,
+   "plan_match": 0.7273,
+   "reply_ok": 1.0
+  },
+  "value_p": {
+   "n": 11,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "view": {
+   "n": 8,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "weigh": {
+   "n": 26,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "why": {
+   "n": 22,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  },
+  "worst_site": {
+   "n": 8,
+   "plan_match": 0.625,
+   "reply_ok": 1.0
+  },
+  "yes_offer": {
+   "n": 8,
+   "plan_match": 1.0,
+   "reply_ok": 1.0
+  }
+ },
+ "median_seconds": 0.0
+}
